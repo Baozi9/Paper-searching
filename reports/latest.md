@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-11-30 08:54
+生成时间：2026-12-01 16:31
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Can smart cities attract the talent they need to thrive?
+## 1. Protected areas must take future ecosystem change into account
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/d41586-026-03467-4
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03909-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03467-4
+- 链接：https://www.nature.com/articles/d41586-026-03909-z
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03467-4 The challenges of high-tech cities in South Korea and China reveal what scientists really want.
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03909-z Protected areas must take future ecosystem change into account
 
-## 2. ‘If we can solve Riemann, what can’t we do?’: mathematicians shocked and excited by AI breakthroughs
+## 2. Researchers need more transparency on philanthropic commitments
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/d41586-026-03835-0
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03911-5
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03835-0
+- 链接：https://www.nature.com/articles/d41586-026-03911-5
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03835-0 Awe, anxiety and opportunity: mathematics community shares mixed emotions following the solution of the field’s biggest unsolved problem.
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03911-5 Researchers need more transparency on philanthropic commitments
 
-## 3. Just eight universities dominate economics Nobel and other top prizes in the field
+## 3. Warning: this product contains fluorocarbons
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/d41586-026-03333-3
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03726-4
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03333-3
+- 链接：https://www.nature.com/articles/d41586-026-03726-4
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03333-3 But economics is an outlier — top prizes in science, engineering and other social sciences go to researchers from a greater number of institutions.
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03726-4 The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our weekly dip into Nature’s archive.
 
-## 4. An enduring climatic burden from past peatland drainage
+## 4. AI could broaden the search for Nobel-worthy science
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/s41586-026-11339-0
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03908-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11339-0
+- 链接：https://www.nature.com/articles/d41586-026-03908-0
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11339-0 Reconstruction of radiative forcing resulting from worldwide peatland drainage over the past two centuries reveals a persistent net warming effect caused by the dominant forcing of...
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0 AI could broaden the search for Nobel-worthy science
 
-## 5. Single-cell variant-to-enhancer-to-gene map for coronary artery disease
+## 5. Regulators must keep testing AI systems even after initial release
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/s41586-026-11275-z
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03910-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11275-z
+- 链接：https://www.nature.com/articles/d41586-026-03910-6
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11275-z A multi-omic gene-expression and chromatin-accessibility map of human coronary artery disease provides a framework for mapping disease-associated genetic variants to cell types,...
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03910-6 Regulators must keep testing AI systems even after initial release
 
-## 6. Heterogeneity co-evolves with architecture to determine colon cancer outcome
+## 6. Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/s41586-026-11301-0
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03913-3
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11301-0
+- 链接：https://www.nature.com/articles/d41586-026-03913-3
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11301-0 Architectural interfaces in colorectal cancer drive cell state diversification through mechanochemical reprogramming of stem cell identities.
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03913-3 The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far beyond today’s capabilities.
 
-## 7. A gut–brain sensory-motor circuit regulates sugar ingestion in Drosophila
+## 7. Chinese scientists are flocking home: the transition isn’t always easy
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/s41586-026-11315-8
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03880-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11315-8
+- 链接：https://www.nature.com/articles/d41586-026-03880-9
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11315-8 In flies, sugar-sensing enteric neurons activate brain neurons that inhibit crop duct motor neurons, relaxing the foregut muscles to facilitate food transfer to the crop, which...
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03880-9 Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change.
 
-## 8. Quantum-enhanced sensing with 500 photons via Fock-space confocal focusing
+## 8. What universities owe the academics they once needed
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/s41586-026-11353-2
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03848-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11353-2
+- 链接：https://www.nature.com/articles/d41586-026-03848-9
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11353-2 Quantum confocal microscopy enables deterministic preparation of high-photon-number Fock-like states with up to 500 photons, reducing photon-number variance by 21.5 dB and achieving...
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03848-9 Universities are changing what they value faster than employees can adapt. Support for career transitions is needed.
 
-## 9. Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST
+## 9. Brain cells for hire: scientists are using computers that run on human neurons
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/s41586-026-11287-9
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03514-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11287-9
+- 链接：https://www.nature.com/articles/d41586-026-03514-0
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11287-9 RNA-guided DNA integration by type I-F3 CRISPR-associated transposases (CASTs) is enhanced by redesigned TnsA and a holo complex whose coordinated conformational licensing reveals a...
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware are making it easier for scientists to work on biocomputers.
 
-## 10. Middle–Late Pleistocene Denisovans and unresolved Homo in southern China
+## 10. Space arms race ramps up: nations must recommit to peace
 
 - 期刊：Nature
-- 日期：2026-11-25
-- DOI：10.1038/s41586-026-11341-6
+- 日期：2026-12-01
+- DOI：10.1038/d41586-026-03891-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11341-6
+- 链接：https://www.nature.com/articles/d41586-026-03891-6
 
-摘要精简：Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11341-6 Dental morphology and proteomic analyses of fossils from southern China identify lineages with and without Denisovan affinity, indicating the diversity of hominin populations in this...
+摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03891-6 Some countries are developing weapons for use in space, endangering the science and engineering that underpins humanity’s development.
