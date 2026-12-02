@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-01 16:31
+生成时间：2026-12-02 21:56
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Protected areas must take future ecosystem change into account
+## 1. Cracked: researchers solve the paradox of eggshells’ strength
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03909-z
+- 日期：2026-12-02
+- DOI：10.1038/d41586-026-03931-1
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03909-z
+- 链接：https://www.nature.com/articles/d41586-026-03931-1
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03909-z Protected areas must take future ecosystem change into account
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1 A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions.
 
-## 2. Researchers need more transparency on philanthropic commitments
+## 2. ‘Ghost’ ships revealed by microphone-toting seabirds
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03911-5
+- 日期：2026-12-02
+- DOI：10.1038/d41586-026-03903-5
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03911-5
+- 链接：https://www.nature.com/articles/d41586-026-03903-5
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03911-5 Researchers need more transparency on philanthropic commitments
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03903-5 Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.
 
-## 3. Warning: this product contains fluorocarbons
+## 3. Second light
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03726-4
+- 日期：2026-12-02
+- DOI：10.1038/d41586-026-03524-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03726-4
+- 链接：https://www.nature.com/articles/d41586-026-03524-y
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03726-4 The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our weekly dip into Nature’s archive.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03524-y Another round?
 
-## 4. AI could broaden the search for Nobel-worthy science
+## 4. Inverted shock waves turn gas physics upside down
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03908-0
+- 日期：2026-12-02
+- DOI：10.1038/d41586-026-03616-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03908-0
+- 链接：https://www.nature.com/articles/d41586-026-03616-9
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0 AI could broaden the search for Nobel-worthy science
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03616-9 In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time.
 
-## 5. Regulators must keep testing AI systems even after initial release
+## 5. Ice-age France witnessed various population influxes
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03910-6
+- 日期：2026-12-02
+- DOI：10.1038/d41586-026-03289-4
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03910-6
+- 链接：https://www.nature.com/articles/d41586-026-03289-4
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03910-6 Regulators must keep testing AI systems even after initial release
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03289-4 Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe and even Siberia moved to the region....
 
-## 6. Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now
+## 6. Author Correction: Virus reactivation in acute and long COVID-19
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03913-3
+- 日期：2026-12-02
+- DOI：10.1038/s41586-026-11447-x
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03913-3
+- 链接：https://www.nature.com/articles/s41586-026-11447-x
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03913-3 The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far beyond today’s capabilities.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11447-x Author Correction: Virus reactivation in acute and long COVID-19
 
-## 7. Chinese scientists are flocking home: the transition isn’t always easy
+## 7. How rainforest swallows savannah
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03880-9
+- 日期：2026-12-02
+- DOI：10.1038/d41586-026-03614-x
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03880-9
+- 链接：https://www.nature.com/articles/d41586-026-03614-x
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03880-9 Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03614-x In central Africa, rainforest has been found to advance into savannah as scattered thickets in which trees shield one another from fire. How general is this route?
 
-## 8. What universities owe the academics they once needed
+## 8. The hack that super-tough tardigrades use to survive total dehydration
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03848-9
+- 日期：2026-12-02
+- DOI：10.1038/d41586-026-03916-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03848-9
+- 链接：https://www.nature.com/articles/d41586-026-03916-0
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03848-9 Universities are changing what they value faster than employees can adapt. Support for career transitions is needed.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03916-0 Wee ‘water bears’ bounce back after years of desiccation by turning cells’ interiors into what might be a glass-like state.
 
-## 9. Brain cells for hire: scientists are using computers that run on human neurons
+## 9. Microbes remain stable in a changing Arctic
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03514-0
+- 日期：2026-12-02
+- DOI：10.1038/d41586-026-03685-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03514-0
+- 链接：https://www.nature.com/articles/d41586-026-03685-w
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware are making it easier for scientists to work on biocomputers.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03685-w Permafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences for greenhouse-gas emissions.
 
-## 10. Space arms race ramps up: nations must recommit to peace
+## 10. A molecular ‘Archimedes screw’ that facilitates the flow of electrons
 
 - 期刊：Nature
-- 日期：2026-12-01
-- DOI：10.1038/d41586-026-03891-6
+- 日期：2026-12-02
+- DOI：10.1038/d41586-026-03433-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03891-6
+- 链接：https://www.nature.com/articles/d41586-026-03433-0
 
-摘要精简：Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03891-6 Some countries are developing weapons for use in space, endangering the science and engineering that underpins humanity’s development.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03433-0 Rotation of a machine known as an Archimedes screw can cause fluid to flow; conversely, a fluid stream can induce its rotation. When an electric current is applied to a molecular...
