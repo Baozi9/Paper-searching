@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-04 01:23
+生成时间：2026-12-05 08:18
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. A drug to help keep common breast tumours at bay
+## 1. Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor
 
 - 期刊：Nature
-- 日期：2026-12-03
-- DOI：10.1038/d41586-026-03902-6
+- 日期：2026-12-04
+- DOI：10.1038/s41586-026-11503-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03902-6
+- 链接：https://www.nature.com/articles/s41586-026-11503-6
 
-摘要精简：Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6 The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.
+摘要精简：Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor
 
-## 2. Photochemical isomerization of alkyl pyridines
+## 2. What’s going on with AI and Internet encryption?
 
 - 期刊：Nature
-- 日期：2026-12-03
-- DOI：10.1038/s41586-026-11500-9
+- 日期：2026-12-04
+- DOI：10.1038/d41586-026-03989-x
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11500-9
+- 链接：https://www.nature.com/articles/d41586-026-03989-x
 
-摘要精简：Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9 Photochemical isomerization of alkyl pyridines
+摘要精简：Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.
 
-## 3. What is Lean? A guide to the software verifying AI maths breakthroughs
+## 3. A rare runaway pulsar hurtles away from home
 
 - 期刊：Nature
-- 日期：2026-12-03
-- DOI：10.1038/d41586-026-03876-5
+- 日期：2026-12-04
+- DOI：10.1038/d41586-026-03915-1
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03876-5
+- 链接：https://www.nature.com/articles/d41586-026-03915-1
 
-摘要精简：Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5 The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.
+摘要精简：Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.
 
-## 4. Jon Clardy obituary: virtuosic detective of natural molecules
+## 4. ‘Exciting times’: stem-cell treatments for heart failure show promise
 
 - 期刊：Nature
-- 日期：2026-12-03
-- DOI：10.1038/d41586-026-03893-4
+- 日期：2026-12-04
+- DOI：10.1038/d41586-026-03930-2
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03893-4
+- 链接：https://www.nature.com/articles/d41586-026-03930-2
 
-摘要精简：Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology.
+摘要精简：Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up.
 
-## 5. Meet the moth with a magnificent moustache — November’s best science images
+## 5. Why AI alone can’t end language inequality in science
 
 - 期刊：Nature
-- 日期：2026-12-03
-- DOI：10.1038/d41586-026-03794-6
+- 日期：2026-12-04
+- DOI：10.1038/d41586-026-03959-3
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03794-6
+- 链接：https://www.nature.com/articles/d41586-026-03959-3
 
-摘要精简：Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03794-6 The month’s sharpest science shots, selected by Nature’s photo team.
+摘要精简：Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.
 
-## 6. NIH plans sweeping preprint mandate that could transform academic publishing
+## 6. What the world’s biggest AI research conference reveals about the future of the field
 
 - 期刊：Nature
-- 日期：2026-12-03
-- DOI：10.1038/d41586-026-03969-1
+- 日期：2026-12-04
+- DOI：10.1038/d41586-026-02726-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03969-1
+- 链接：https://www.nature.com/articles/d41586-026-02726-8
 
-摘要精简：Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03969-1 US biomedical funder wants scientists to share manuscripts online as soon as they submit them to journals.
+摘要精简：Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.
 
-## 7. Internet security needs urgent ‘post-quantum’ upgrade — what you need to know
+## 7. ‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?
 
 - 期刊：Nature
-- 日期：2026-12-03
-- DOI：10.1038/d41586-026-03971-7
+- 日期：2026-12-04
+- DOI：10.1038/d41586-026-03759-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03971-7
+- 链接：https://www.nature.com/articles/d41586-026-03759-9
 
-摘要精简：Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03971-7 Researchers have spent decades preparing for quantum threats. Now governments and tech firms are urging the migration to post-quantum cryptography.
+摘要精简：Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03759-9 Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.
 
-## 8. Pangenome filtering and Asgard contributions to eukaryotes
+## 8. The super El Niño is peaking — forecasts for 2027 are ominous
+
+- 期刊：Nature
+- 日期：2026-12-04
+- DOI：10.1038/d41586-026-03976-2
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03976-2
+
+摘要精简：Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03976-2 The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.
+
+## 9. The suns of Jupiter
+
+- 期刊：Nature
+- 日期：2026-12-04
+- DOI：10.1038/d41586-026-03526-w
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03526-w
+
+摘要精简：Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03526-w Gas pressure.
+
+## 10. What 580,000 ChatGPT messages reveal about how scientists use AI
 
 - 期刊：Nature
 - 日期：2026-12-02
-- DOI：10.1038/s41586-026-11261-5
+- DOI：10.1038/d41586-026-03898-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11261-5
+- 链接：https://www.nature.com/articles/d41586-026-03898-z
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11261-5 Pangenome filtering and Asgard contributions to eukaryotes
-
-## 9. How eggshells both resist and enable fractures
-
-- 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/d41586-026-03612-z
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03612-z
-
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03612-z A biomechanical analysis of eggshells reveals how they have the strength and weakness needed to ensure that they crack only when a chick is ready to emerge.
-
-## 10. How the brain makes sense of nerve signals from the gut
-
-- 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/d41586-026-03615-w
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03615-w
-
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03615-w Training mice to report nerve stimulation shows that a brain region both represents the inputs and shapes judgements about whether they occurred.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03898-z Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.
