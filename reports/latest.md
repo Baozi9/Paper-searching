@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-06 08:01
+生成时间：2026-12-07 08:49
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI
-
-- 期刊：Nature
-- 日期：2026-12-05
-- DOI：10.1038/d41586-026-03994-0
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03994-0
-
-摘要精简：Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.
-
-## 2. Preprints are surging: how will science deal with the deluge?
+## 1. Wafer-scale III–V-on-silicon nitride quantum photonic platform
 
 - 期刊：Nature
 - 日期：2026-12-02
-- DOI：10.1038/d41586-026-03881-8
+- DOI：10.1038/s41586-026-11355-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03881-8
+- 链接：https://www.nature.com/articles/s41586-026-11355-0
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03881-8 Some researchers argue that unreviewed manuscripts posted online are the future of science.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11355-0 A wafer-scale III–V-on-SiN quantum photonic platform that integrates III–V materials with foundry-fabricated ultralow-optical-loss SiN circuits addresses longstanding challenges to...
 
-## 3. ‘We are very scared right now’ — super El Niño linked to mass animal die-offs
+## 2. Topologically selective deconstruction of polymers
 
 - 期刊：Nature
 - 日期：2026-12-02
-- DOI：10.1038/d41586-026-03917-z
+- DOI：10.1038/s41586-026-11343-4
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03917-z
+- 链接：https://www.nature.com/articles/s41586-026-11343-4
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03917-z The unseasonably warm waters in the Pacific Ocean have disrupted food webs, leaving seabirds and sea lions starving.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11343-4 An analysis of polymer topology shows that polymer networks are disassembled by enzymes in a topology-dependent manner; their mechanism informs mimicry in synthetically catalysed...
 
-## 4. Cooperation and conflict below ground
+## 3. Autonomous liquid-cell electron tomography for 4D nanoparticle reactions
 
 - 期刊：Nature
 - 日期：2026-12-02
-- DOI：10.1038/d41586-026-03686-9
+- DOI：10.1038/s41586-026-11291-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03686-9
+- 链接：https://www.nature.com/articles/s41586-026-11291-z
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03686-9 Plants rely on microbes for nutrients such as nitrogen. Now it emerges that a fungus and a bacterium together boost plant growth when nitrogen is scarce, yet stay rivals.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11291-z A new autonomous method combining closed-loop acquisition with liquid-cell transmission electron microscopy is described for generating 4D datasets of nanoparticle transformations at...
 
-## 5. Clinical trials happen where the resources are, not where the diseases are
+## 4. Quantum simulation of the Dicke model in a two-dimensional ion crystal
 
 - 期刊：Nature
 - 日期：2026-12-02
-- DOI：10.1038/d41586-026-03613-y
+- DOI：10.1038/s41586-026-11346-1
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03613-y
+- 链接：https://www.nature.com/articles/s41586-026-11346-1
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03613-y Participation in clinical trials is biased towards high-income countries. This affects the generalizability of results, health equity and the development of research systems.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11346-1 A two-dimensional crystal of approximately 100 trapped ions realizes the Dicke model, providing a scalable platform to study nearly unitary, non-equilibrium light–matter dynamics and...
 
-## 6. Most detailed Milky Way map yet reveals hidden black holes and host of new planets
+## 5. PARP inhibitors induce centromeric DNA rearrangements
 
 - 期刊：Nature
 - 日期：2026-12-02
-- DOI：10.1038/d41586-026-03929-9
+- DOI：10.1038/s41586-026-11379-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03929-9
+- 链接：https://www.nature.com/articles/s41586-026-11379-6
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03929-9 Europe’s Gaia space observatory releases massive trove of data — wowing astronomers.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11379-6 PARP inhibitors induce centromeric DNA rearrangements, with implications for haematological toxicity, while the MHF1–MHF2–FANCM complex protects centromeric replication forks and its...
 
-## 7. How centuries of peatland drainage have heated Earth
+## 6. Generation and measurement of rarefaction shock waves in dense vapours
 
 - 期刊：Nature
 - 日期：2026-12-02
-- DOI：10.1038/d41586-026-03868-5
+- DOI：10.1038/s41586-026-11310-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03868-5
+- 链接：https://www.nature.com/articles/s41586-026-11310-z
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03868-5 The warming effect from carbon dioxide released by draining peatlands since 1800 outweighs the cooling effect resulting from a reduction in methane emissions, explaining about 3% of...
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11310-z Experiments with dense siloxane vapour provide direct evidence of rarefaction shock waves, validating nonclassical gas dynamics theory and opening possibilities for innovative energy...
 
-## 8. Chemical bonds essential to life formed abiotically in ancient celestial bodies
+## 7. Global inequalities in clinical trial participation
 
 - 期刊：Nature
 - 日期：2026-12-02
-- DOI：10.1038/d41586-026-03611-0
+- DOI：10.1038/s41586-026-11334-5
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03611-0
+- 链接：https://www.nature.com/articles/s41586-026-11334-5
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03611-0 The discovery of simple compounds, known as phosphoesters, in samples collected from an asteroid has far‑reaching implications for the origin of life.
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11334-5 An analysis of randomized clinical trials worldwide shows that disparities in research participation stem primarily from national differences in research capacity and infrastructure,...
 
-## 9. Reply to: Pangenome filtering and Asgard contributions to eukaryotes
+## 8. The dynamic genomic prehistory of glacial western Europe
 
 - 期刊：Nature
 - 日期：2026-12-02
-- DOI：10.1038/s41586-026-11260-6
+- DOI：10.1038/s41586-026-11193-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11260-6
+- 链接：https://www.nature.com/articles/s41586-026-11193-0
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11260-6 Reply to: Pangenome filtering and Asgard contributions to eukaryotes
+摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11193-0 Genome sequencing of ancient human material from the late Upper Palaeolithic of southwestern France reveals a dynamic demographic and cultural landscape, with transient influxes of...
 
-## 10. Prion strain evolution across a species barrier viewed at molecular scale
+## 9. Closeup on somatic variation
 
-- 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/s41586-026-11392-9
+- 期刊：Nature Methods
+- 日期：2026-12-04
+- DOI：10.1038/s41592-026-03403-4
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11392-9
+- 链接：https://www.nature.com/articles/s41592-026-03403-4
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11392-9 Prions constitute an ensemble and novel folds can be generated on crossing a species transmission barrier.
+摘要精简：Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03403-4 Advances in sequencing technologies and computational methods hold promise for more complete profiling of somatic variants in human genomes.
+
+## 10. Machine learning for ecology
+
+- 期刊：Nature Methods
+- 日期：2026-12-04
+- DOI：10.1038/s41592-026-03399-x
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41592-026-03399-x
+
+摘要精简：Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03399-x Machine learning methods can help find ecological patterns that humans might miss, fill in gaps in data collection, and predict species response to habitat change.
