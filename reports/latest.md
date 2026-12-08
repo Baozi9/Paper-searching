@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-07 08:49
+生成时间：2026-12-08 11:10
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Wafer-scale III–V-on-silicon nitride quantum photonic platform
+## 1. Research careers should extend beyond university walls
 
 - 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/s41586-026-11355-0
+- 日期：2026-12-08
+- DOI：10.1038/d41586-026-04008-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11355-0
+- 链接：https://www.nature.com/articles/d41586-026-04008-9
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11355-0 A wafer-scale III–V-on-SiN quantum photonic platform that integrates III–V materials with foundry-fabricated ultralow-optical-loss SiN circuits addresses longstanding challenges to...
+摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04008-9 Research careers should extend beyond university walls
 
-## 2. Topologically selective deconstruction of polymers
+## 2. We should plan for the possibility of AI suffering
 
 - 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/s41586-026-11343-4
+- 日期：2026-12-08
+- DOI：10.1038/d41586-026-04006-x
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11343-4
+- 链接：https://www.nature.com/articles/d41586-026-04006-x
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11343-4 An analysis of polymer topology shows that polymer networks are disassembled by enzymes in a topology-dependent manner; their mechanism informs mimicry in synthetically catalysed...
+摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04006-x We should plan for the possibility of AI suffering
 
-## 3. Autonomous liquid-cell electron tomography for 4D nanoparticle reactions
+## 3. Clinical guidelines should flag pivotal trials
 
 - 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/s41586-026-11291-z
+- 日期：2026-12-08
+- DOI：10.1038/d41586-026-04007-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11291-z
+- 链接：https://www.nature.com/articles/d41586-026-04007-w
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11291-z A new autonomous method combining closed-loop acquisition with liquid-cell transmission electron microscopy is described for generating 4D datasets of nanoparticle transformations at...
+摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04007-w Clinical guidelines should flag pivotal trials
 
-## 4. Quantum simulation of the Dicke model in a two-dimensional ion crystal
+## 4. AI should free workers, not overburden them
 
 - 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/s41586-026-11346-1
+- 日期：2026-12-08
+- DOI：10.1038/d41586-026-04005-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11346-1
+- 链接：https://www.nature.com/articles/d41586-026-04005-y
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11346-1 A two-dimensional crystal of approximately 100 trapped ions realizes the Dicke model, providing a scalable platform to study nearly unitary, non-equilibrium light–matter dynamics and...
+摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04005-y AI should free workers, not overburden them
 
-## 5. PARP inhibitors induce centromeric DNA rearrangements
+## 5. Accelerating extinction risk for reef-building corals
 
 - 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/s41586-026-11379-6
+- 日期：2026-12-08
+- DOI：10.1038/d41586-026-03618-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11379-6
+- 链接：https://www.nature.com/articles/d41586-026-03618-7
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11379-6 PARP inhibitors induce centromeric DNA rearrangements, with implications for haematological toxicity, while the MHF1–MHF2–FANCM complex protects centromeric replication forks and its...
+摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03618-7 One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to lower carbon dioxide levels.
 
-## 6. Generation and measurement of rarefaction shock waves in dense vapours
+## 6. Versatile antibody defangs two types of snake-venom toxins
 
 - 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/s41586-026-11310-z
+- 日期：2026-12-07
+- DOI：10.1038/d41586-026-03901-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11310-z
+- 链接：https://www.nature.com/articles/d41586-026-03901-7
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11310-z Experiments with dense siloxane vapour provide direct evidence of rarefaction shock waves, validating nonclassical gas dynamics theory and opening possibilities for innovative energy...
+摘要精简：Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7 Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.
 
-## 7. Global inequalities in clinical trial participation
+## 7. Nature ’s 10: Ten people who helped to shape science in 2026
 
 - 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/s41586-026-11334-5
+- 日期：2026-12-07
+- DOI：10.1038/d41586-026-03739-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11334-5
+- 链接：https://www.nature.com/articles/d41586-026-03739-z
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11334-5 An analysis of randomized clinical trials worldwide shows that disparities in research participation stem primarily from national differences in research capacity and infrastructure,...
+摘要精简：Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-z A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of...
 
-## 8. The dynamic genomic prehistory of glacial western Europe
+## 8. Amoebas as big as cauliflowers and bright night skies: Books in brief
 
 - 期刊：Nature
-- 日期：2026-12-02
-- DOI：10.1038/s41586-026-11193-0
+- 日期：2026-12-07
+- DOI：10.1038/d41586-026-04002-1
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11193-0
+- 链接：https://www.nature.com/articles/d41586-026-04002-1
 
-摘要精简：Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11193-0 Genome sequencing of ancient human material from the late Upper Palaeolithic of southwestern France reveals a dynamic demographic and cultural landscape, with transient influxes of...
+摘要精简：Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1 Andrew Robinson reviews five of the best science picks.
 
-## 9. Closeup on somatic variation
+## 9. Photochemical deconstruction of alkenes into alkylating reagents
 
-- 期刊：Nature Methods
-- 日期：2026-12-04
-- DOI：10.1038/s41592-026-03403-4
+- 期刊：Nature
+- 日期：2026-12-07
+- DOI：10.1038/s41586-026-11502-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03403-4
+- 链接：https://www.nature.com/articles/s41586-026-11502-7
 
-摘要精简：Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03403-4 Advances in sequencing technologies and computational methods hold promise for more complete profiling of somatic variants in human genomes.
+摘要精简：Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7 Photochemical deconstruction of alkenes into alkylating reagents
 
-## 10. Machine learning for ecology
+## 10. Cracked — researchers solve the paradox of egg shells
 
-- 期刊：Nature Methods
-- 日期：2026-12-04
-- DOI：10.1038/s41592-026-03399-x
+- 期刊：Nature
+- 日期：2026-12-07
+- DOI：10.1038/d41586-026-03990-4
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03399-x
+- 链接：https://www.nature.com/articles/d41586-026-03990-4
 
-摘要精简：Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03399-x Machine learning methods can help find ecological patterns that humans might miss, fill in gaps in data collection, and predict species response to habitat change.
+摘要精简：Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4 Strong but breakable bird eggs give up their secrets.
