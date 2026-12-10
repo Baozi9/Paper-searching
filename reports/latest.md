@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-09 11:53
+生成时间：2026-12-10 14:46
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Breakthrough ‘metalens’ tech could transform medicine — and your phone
+## 1. The maggot makes the Malbec
+
+- 期刊：Nature
+- 日期：2026-12-10
+- DOI：10.1038/d41586-026-03991-3
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03991-3
+
+摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3 Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.
+
+## 2. How to spot a sham scientific society — and protect your reputation
+
+- 期刊：Nature
+- 日期：2026-12-10
+- DOI：10.1038/d41586-026-03758-w
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03758-w
+
+摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-w As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.
+
+## 3. I work with an astronaut on Earth-bound research — perhaps you could, too
+
+- 期刊：Nature
+- 日期：2026-12-10
+- DOI：10.1038/d41586-026-04034-7
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04034-7
+
+摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7 Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.
+
+## 4. Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz
+
+- 期刊：Nature
+- 日期：2026-12-10
+- DOI：10.1038/d41586-026-03855-w
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03855-w
+
+摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-w Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!
+
+## 5. Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers
+
+- 期刊：Nature
+- 日期：2026-12-10
+- DOI：10.1038/s41586-026-11471-x
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41586-026-11471-x
+
+摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers
+
+## 6. Author Correction: Food systems transformation would reshape global agriculture
+
+- 期刊：Nature
+- 日期：2026-12-10
+- DOI：10.1038/s41586-026-11529-w
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41586-026-11529-w
+
+摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11529-w Author Correction: Food systems transformation would reshape global agriculture
+
+## 7. Cut marks and a smashed skull reveal evidence of ancient elephant butchery
 
 - 期刊：Nature
 - 日期：2026-12-09
-- DOI：10.1038/d41586-026-03962-8
+- DOI：10.1038/d41586-026-04029-4
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03962-8
+- 链接：https://www.nature.com/articles/d41586-026-04029-4
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03962-8 Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04029-4 Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of our early relatives — plus, mapping the Milky Way’s massive ‘superbubbles’.
 
-## 2. AI’s water use is colossal — scientists are now revealing just how big
+## 8. China is the global leader in clinical trials — and it’s changing what drugs get made
 
 - 期刊：Nature
 - 日期：2026-12-09
-- DOI：10.1038/d41586-026-04017-8
+- DOI：10.1038/d41586-026-03918-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04017-8
+- 链接：https://www.nature.com/articles/d41586-026-03918-y
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8 AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03918-y Although most new medicines developed last year came from North America, China is catching up.
 
-## 3. Festive wishes from Nature
+## 9. Humanoid robots have achieved a surgical first — what comes next?
 
 - 期刊：Nature
-- 日期：2026-12-08
-- DOI：10.1038/d41586-026-03727-3
+- 日期：2026-12-09
+- DOI：10.1038/d41586-026-03786-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03727-3
+- 链接：https://www.nature.com/articles/d41586-026-03786-6
 
-摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03727-3 A special seasonal message for News & Views readers, and biting insects turn their nose up at one Nature reader.
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03786-6 With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future uses.
 
-## 4. Seafood farms breed a boom in rivers’ drug-resistant microbes
+## 10. Ancient DNA traces the origins of European dog breeds
 
 - 期刊：Nature
-- 日期：2026-12-08
-- DOI：10.1038/d41586-026-03923-1
+- 日期：2026-12-09
+- DOI：10.1038/d41586-026-03619-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03923-1
+- 链接：https://www.nature.com/articles/d41586-026-03619-6
 
-摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03923-1 Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies.
-
-## 5. One-step azetidine synthesis by C(sp 3 )–H amination of free amines
-
-- 期刊：Nature
-- 日期：2026-12-08
-- DOI：10.1038/s41586-026-11516-1
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11516-1
-
-摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11516-1 One-step azetidine synthesis by C(sp 3 )–H amination of free amines
-
-## 6. Found: supervolcano’s secret magma stash
-
-- 期刊：Nature
-- 日期：2026-12-08
-- DOI：10.1038/d41586-026-03983-3
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03983-3
-
-摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03983-3 Scientists estimate that the reservoir beneath the Toba supervolcano holds roughly 180 cubic kilometres of molten rock, which could fuel future eruptions.
-
-## 7. AI’s dangers were exposed in 2026 — but they are not inevitable
-
-- 期刊：Nature
-- 日期：2026-12-08
-- DOI：10.1038/d41586-026-03977-1
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03977-1
-
-摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03977-1 In the first of a three-part series on artificial intelligence and science, Nature explains why the world must mitigate the dangers of AI.
-
-## 8. A universal log for medical AI
-
-- 期刊：Nature
-- 日期：2026-12-08
-- DOI：10.1038/s41586-026-11510-7
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11510-7
-
-摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11510-7 A universal log for medical AI
-
-## 9. How to advance universal health coverage in the poorest countries
-
-- 期刊：Nature
-- 日期：2026-12-08
-- DOI：10.1038/d41586-026-03965-5
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03965-5
-
-摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03965-5 Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries.
-
-## 10. Daily briefing: Meet the people who shaped science in 2026
-
-- 期刊：Nature
-- 日期：2026-12-08
-- DOI：10.1038/d41586-026-04027-6
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04027-6
-
-摘要精简：Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04027-6 Nature’s 10 celebrates the individuals who informed and inspired us this year. Plus, the first images from the Nancy Grace Roman Space Telescope and how to advance universal health...
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03619-6 An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to identify the dog populations that were genetic precursors of modern breeds.
