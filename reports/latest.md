@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-11 15:38
+生成时间：2026-12-12 15:00
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes
+## 1. US lawmakers block controversial White House science overhaul
+
+- 期刊：Nature
+- 日期：2026-12-12
+- DOI：10.1038/d41586-026-04068-x
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04068-x
+
+摘要精简：Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.
+
+## 2. Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide
 
 - 期刊：Nature
 - 日期：2026-12-11
-- DOI：10.1038/d41586-026-03914-2
+- DOI：10.1038/s41586-026-11528-x
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03914-2
+- 链接：https://www.nature.com/articles/s41586-026-11528-x
 
-摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03914-2 Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.
+摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide
 
-## 2. The last famous astronaut
+## 3. How humpback whales beat the heat in tropical waters
 
 - 期刊：Nature
 - 日期：2026-12-11
-- DOI：10.1038/d41586-026-03530-0
+- DOI：10.1038/d41586-026-03995-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03530-0
+- 链接：https://www.nature.com/articles/d41586-026-03995-z
 
-摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03530-0 Reality check.
+摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool.
 
-## 3. ‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming
+## 4. Briefing Chat: Live from the world’s biggest AI conference
 
 - 期刊：Nature
 - 日期：2026-12-11
-- DOI：10.1038/d41586-026-04061-4
+- DOI：10.1038/d41586-026-04071-2
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04061-4
+- 链接：https://www.nature.com/articles/d41586-026-04071-2
 
-摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.
+摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.
 
-## 4. This ‘immortal’ jellyfish can escape death — now biologists know how
+## 5. Surge in delayed grant renewals at NIH linked to political screening
 
 - 期刊：Nature
-- 日期：2026-12-10
-- DOI：10.1038/d41586-026-04041-8
+- 日期：2026-12-11
+- DOI：10.1038/d41586-026-04062-3
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04041-8
+- 链接：https://www.nature.com/articles/d41586-026-04062-3
 
-摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8 A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.
+摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.
 
-## 5. What’s a Nobel prize really worth?
+## 6. Tracking microplastics in wild ecosystems
 
 - 期刊：Nature
-- 日期：2026-12-10
-- DOI：10.1038/d41586-026-03850-1
+- 日期：2026-12-11
+- DOI：10.1038/d41586-026-03691-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03850-1
+- 链接：https://www.nature.com/articles/d41586-026-03691-y
 
-摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.
+摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03691-y Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global environmental processes.
 
-## 6. AI researchers’ big fear: being responsible for a technology they do not control
-
-- 期刊：Nature
-- 日期：2026-12-10
-- DOI：10.1038/d41586-026-04063-2
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04063-2
-
-摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04063-2 At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.
-
-## 7. Brains co-opted by cancer can unleash damage across the body
-
-- 期刊：Nature
-- 日期：2026-12-10
-- DOI：10.1038/d41586-026-04009-8
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04009-8
-
-摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04009-8 A single mutation sparks tumour–brain communication that helps cancer to grow.
-
-## 8. What the world’s fastest growing bacteria are teaching biologists about evolution
-
-- 期刊：Nature
-- 日期：2026-12-10
-- DOI：10.1038/d41586-026-04030-x
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04030-x
-
-摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04030-x Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.
-
-## 9. New AlphaFold model maps hidden chemical signals in cells
-
-- 期刊：Nature
-- 日期：2026-12-10
-- DOI：10.1038/d41586-026-04042-7
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04042-7
-
-摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04042-7 The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.
-
-## 10. These are the top wild creatures living in people’s homes
+## 7. ‘There’s a lot of fear’: inside the AI shake-up of computer-science education
 
 - 期刊：Nature
 - 日期：2026-12-09
-- DOI：10.1038/d41586-026-03996-y
+- DOI：10.1038/d41586-026-03956-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03996-y
+- 链接：https://www.nature.com/articles/d41586-026-03956-6
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03996-y Volunteer scientists in Canada and the United States recorded thousands of species, including insects, arachnids and even an alligator.
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03956-6 Educators are testing ways to upskill students as new technology rattles the job market.
+
+## 8. Daily briefing: How much water does AI really consume?
+
+- 期刊：Nature
+- 日期：2026-12-09
+- DOI：10.1038/d41586-026-04049-0
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04049-0
+
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04049-0 Measuring the technology’s water footprint is no mean feat. Plus, a rescued report card reveals climate chaos in the Arctic and the researcher who solved a naked-mole-rat mystery.
+
+## 9. Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer
+
+- 期刊：Nature
+- 日期：2026-12-09
+- DOI：10.1038/s41586-026-11492-6
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41586-026-11492-6
+
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11492-6 Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer
+
+## 10. Global warming will weaken ocean currents — could this make Europe colder?
+
+- 期刊：Nature
+- 日期：2026-12-09
+- DOI：10.1038/d41586-026-03617-8
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03617-8
+
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.
