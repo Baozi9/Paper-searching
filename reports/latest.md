@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-12 15:00
+生成时间：2026-12-13 13:45
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. US lawmakers block controversial White House science overhaul
-
-- 期刊：Nature
-- 日期：2026-12-12
-- DOI：10.1038/d41586-026-04068-x
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04068-x
-
-摘要精简：Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.
-
-## 2. Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide
-
-- 期刊：Nature
-- 日期：2026-12-11
-- DOI：10.1038/s41586-026-11528-x
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11528-x
-
-摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide
-
-## 3. How humpback whales beat the heat in tropical waters
-
-- 期刊：Nature
-- 日期：2026-12-11
-- DOI：10.1038/d41586-026-03995-z
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03995-z
-
-摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool.
-
-## 4. Briefing Chat: Live from the world’s biggest AI conference
-
-- 期刊：Nature
-- 日期：2026-12-11
-- DOI：10.1038/d41586-026-04071-2
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04071-2
-
-摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.
-
-## 5. Surge in delayed grant renewals at NIH linked to political screening
-
-- 期刊：Nature
-- 日期：2026-12-11
-- DOI：10.1038/d41586-026-04062-3
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04062-3
-
-摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.
-
-## 6. Tracking microplastics in wild ecosystems
-
-- 期刊：Nature
-- 日期：2026-12-11
-- DOI：10.1038/d41586-026-03691-y
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03691-y
-
-摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03691-y Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global environmental processes.
-
-## 7. ‘There’s a lot of fear’: inside the AI shake-up of computer-science education
+## 1. Peak crisis for Cuban science as power cuts bite
 
 - 期刊：Nature
 - 日期：2026-12-09
-- DOI：10.1038/d41586-026-03956-6
+- DOI：10.1038/d41586-026-03457-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03956-6
+- 链接：https://www.nature.com/articles/d41586-026-03457-6
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03956-6 Educators are testing ways to upskill students as new technology rattles the job market.
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03457-6 US-imposed sanctions against the island nation are having a major impact on its science sector.
 
-## 8. Daily briefing: How much water does AI really consume?
+## 2. Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA
 
 - 期刊：Nature
 - 日期：2026-12-09
-- DOI：10.1038/d41586-026-04049-0
+- DOI：10.1038/d41586-026-04004-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04049-0
+- 链接：https://www.nature.com/articles/d41586-026-04004-z
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04049-0 Measuring the technology’s water footprint is no mean feat. Plus, a rescued report card reveals climate chaos in the Arctic and the researcher who solved a naked-mole-rat mystery.
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04004-z A new-found enzyme slices open the mitochondrial genome in fruit-fly sperm, paving the way for dominance of maternal DNA.
 
-## 9. Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer
+## 3. Breakthrough in self-assembly process could usher in next-generation displays
 
 - 期刊：Nature
 - 日期：2026-12-09
-- DOI：10.1038/s41586-026-11492-6
+- DOI：10.1038/d41586-026-03688-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11492-6
+- 链接：https://www.nature.com/articles/d41586-026-03688-7
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11492-6 Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03688-7 The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.
 
-## 10. Global warming will weaken ocean currents — could this make Europe colder?
+## 4. The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them
 
 - 期刊：Nature
 - 日期：2026-12-09
-- DOI：10.1038/d41586-026-03617-8
+- DOI：10.1038/d41586-026-03997-x
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03617-8
+- 链接：https://www.nature.com/articles/d41586-026-03997-x
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03997-x Massive cavities play a part in shaping our Galaxy and dictating where stars form.
+
+## 5. Quantum-photonic circuits made at chip size by combining materials
+
+- 期刊：Nature
+- 日期：2026-12-09
+- DOI：10.1038/d41586-026-03933-z
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03933-z
+
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03933-z Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion and nearly lossless photodetection. Together, these...
+
+## 6. The Patch Man
+
+- 期刊：Nature
+- 日期：2026-12-09
+- DOI：10.1038/d41586-026-03528-8
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03528-8
+
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03528-8 No escape?
+
+## 7. Elephant carcass sheds light on early human tool-making and diet
+
+- 期刊：Nature
+- 日期：2026-12-09
+- DOI：10.1038/d41586-026-03698-5
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03698-5
+
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03698-5 A 2.6-million-year-old elephant carcass associated with stone tools shows how early hominins exploited large animals in landscapes they shared with carnivores and other competitors....
+
+## 8. Why some scientists leave the lab for finance
+
+- 期刊：Nature
+- 日期：2026-12-09
+- DOI：10.1038/d41586-026-03460-x
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03460-x
+
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03460-x Three people who made the move explain the benefits of a career change and how their scientific training carried over.
+
+## 9. Superbubble breakout shapes the Milky Way and the Radcliffe Wave
+
+- 期刊：Nature
+- 日期：2026-12-09
+- DOI：10.1038/s41586-026-11364-z
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41586-026-11364-z
+
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11364-z A three-dimensional dust map shows that stellar feedback has fragmented the Milky Way into superbubbles, explaining local gas structures, including the Radcliffe Wave.
+
+## 10. Lineages leading to European dog breeds diverged by the high Middle Ages
+
+- 期刊：Nature
+- 日期：2026-12-09
+- DOI：10.1038/s41586-026-11383-w
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41586-026-11383-w
+
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11383-w A palaeogenomic analysis of 51 ancient dog genomes uncovers the genetic history leading to modern dog breeds in Europe, and reveals that some were already well established hundreds...
