@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-13 13:45
+生成时间：2026-12-14 14:47
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Peak crisis for Cuban science as power cuts bite
+## 1. Author Correction: Mitochondrial origins of the pressure to sleep
+
+- 期刊：Nature
+- 日期：2026-12-14
+- DOI：10.1038/s41586-026-11527-y
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41586-026-11527-y
+
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep
+
+## 2. How the G20 can support disaster resilience
+
+- 期刊：Nature
+- 日期：2026-12-14
+- DOI：10.1038/d41586-026-04039-2
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04039-2
+
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04039-2 Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to protect communities.
+
+## 3. The best science images of 2026 — Nature ’s picks
+
+- 期刊：Nature
+- 日期：2026-12-14
+- DOI：10.1038/d41586-026-03984-2
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03984-2
+
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03984-2 Marvels of microscopy, daring space missions, unusually athletic robots and more.
+
+## 4. Eat, shoot or leave: how should we handle invasive species?
+
+- 期刊：Nature
+- 日期：2026-12-14
+- DOI：10.1038/d41586-026-04037-4
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04037-4
+
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04037-4 Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers.
+
+## 5. ‘Unplug’ — the best way to resist the rise of the artificial state
+
+- 期刊：Nature
+- 日期：2026-12-14
+- DOI：10.1038/d41586-026-04038-3
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04038-3
+
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04038-3 An impassioned, provocative and wide-ranging account asks how increasingly smart machines are threatening democracy.
+
+## 6. Beyond Marie Skłodowska-Curie: women in science need more than one role model
+
+- 期刊：Nature
+- 日期：2026-12-14
+- DOI：10.1038/d41586-026-03458-5
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03458-5
+
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?
+
+## 7. Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity
 
 - 期刊：Nature
 - 日期：2026-12-09
-- DOI：10.1038/d41586-026-03457-6
+- DOI：10.1038/s41586-026-11404-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03457-6
+- 链接：https://www.nature.com/articles/s41586-026-11404-8
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03457-6 US-imposed sanctions against the island nation are having a major impact on its science sector.
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11404-8 Multiplexed CRISPR screens of paralogue gene pairs identify the E3 ubiquitin ligases RNF19A and RNF19B as functionally redundant tumour suppressors of antitumour immunity.
 
-## 2. Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA
+## 8. Young donor extracellular vesicles enhance mRNA vaccination in aged mice
 
 - 期刊：Nature
 - 日期：2026-12-09
-- DOI：10.1038/d41586-026-04004-z
+- DOI：10.1038/s41586-026-11131-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04004-z
+- 链接：https://www.nature.com/articles/s41586-026-11131-0
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04004-z A new-found enzyme slices open the mitochondrial genome in fruit-fly sperm, paving the way for dominance of maternal DNA.
+摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11131-0 Extracellular vesicles from activated macrophages of young donors enhance mRNA vaccine responses in aged mice by transiently improving dendritic cell function.
 
-## 3. Breakthrough in self-assembly process could usher in next-generation displays
+## 9. HBMAP: Bayesian inference of neural circuits from barcoded projection mapping
 
-- 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/d41586-026-03688-7
+- 期刊：Nature Methods
+- 日期：2026-12-14
+- DOI：10.1038/s41592-026-03354-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03688-7
+- 链接：https://www.nature.com/articles/s41592-026-03354-w
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03688-7 The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.
+摘要精简：Nature Methods, Published online: 14 December 2026; doi:10.1038/s41592-026-03354-w HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in...
 
-## 4. The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them
+## 10. Massively parallel analysis of coding mutations with CodonPrime
 
-- 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/d41586-026-03997-x
+- 期刊：Nature Methods
+- 日期：2026-12-14
+- DOI：10.1038/s41592-026-03364-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03997-x
+- 链接：https://www.nature.com/articles/s41592-026-03364-8
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03997-x Massive cavities play a part in shaping our Galaxy and dictating where stars form.
-
-## 5. Quantum-photonic circuits made at chip size by combining materials
-
-- 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/d41586-026-03933-z
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03933-z
-
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03933-z Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion and nearly lossless photodetection. Together, these...
-
-## 6. The Patch Man
-
-- 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/d41586-026-03528-8
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03528-8
-
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03528-8 No escape?
-
-## 7. Elephant carcass sheds light on early human tool-making and diet
-
-- 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/d41586-026-03698-5
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03698-5
-
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03698-5 A 2.6-million-year-old elephant carcass associated with stone tools shows how early hominins exploited large animals in landscapes they shared with carnivores and other competitors....
-
-## 8. Why some scientists leave the lab for finance
-
-- 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/d41586-026-03460-x
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03460-x
-
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03460-x Three people who made the move explain the benefits of a career change and how their scientific training carried over.
-
-## 9. Superbubble breakout shapes the Milky Way and the Radcliffe Wave
-
-- 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/s41586-026-11364-z
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11364-z
-
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11364-z A three-dimensional dust map shows that stellar feedback has fragmented the Milky Way into superbubbles, explaining local gas structures, including the Radcliffe Wave.
-
-## 10. Lineages leading to European dog breeds diverged by the high Middle Ages
-
-- 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/s41586-026-11383-w
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11383-w
-
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11383-w A palaeogenomic analysis of 51 ancient dog genomes uncovers the genetic history leading to modern dog breeds in Europe, and reveals that some were already well established hundreds...
+摘要精简：Nature Methods, Published online: 14 December 2026; doi:10.1038/s41592-026-03364-8 CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing.
