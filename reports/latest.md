@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-14 14:47
+生成时间：2026-12-15 19:46
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Author Correction: Mitochondrial origins of the pressure to sleep
+## 1. Power to the PhDs: early-career researchers must organize for greater research autonomy
 
 - 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/s41586-026-11527-y
+- 日期：2026-12-15
+- DOI：10.1038/d41586-026-04088-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11527-y
+- 链接：https://www.nature.com/articles/d41586-026-04088-7
 
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7 Power to the PhDs: early-career researchers must organize for greater research autonomy
 
-## 2. How the G20 can support disaster resilience
+## 2. Who gets trusted access to frontier AI during a disease outbreak?
 
 - 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/d41586-026-04039-2
+- 日期：2026-12-15
+- DOI：10.1038/d41586-026-04086-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04039-2
+- 链接：https://www.nature.com/articles/d41586-026-04086-9
 
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04039-2 Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to protect communities.
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?
 
-## 3. The best science images of 2026 — Nature ’s picks
+## 3. Pay reviewers for quality, not just speed
 
 - 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/d41586-026-03984-2
+- 日期：2026-12-15
+- DOI：10.1038/d41586-026-04089-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03984-2
+- 链接：https://www.nature.com/articles/d41586-026-04089-6
 
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03984-2 Marvels of microscopy, daring space missions, unusually athletic robots and more.
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6 Pay reviewers for quality, not just speed
 
-## 4. Eat, shoot or leave: how should we handle invasive species?
+## 4. Reflections on the work of J. J. Thomson, who discovered electrons
 
 - 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/d41586-026-04037-4
+- 日期：2026-12-15
+- DOI：10.1038/d41586-026-03728-2
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04037-4
+- 链接：https://www.nature.com/articles/d41586-026-03728-2
 
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04037-4 Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers.
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2 Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week’s pick from the Nature archive.
 
-## 5. ‘Unplug’ — the best way to resist the rise of the artificial state
+## 5. AI data centres must account for seasonal water stress
 
 - 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/d41586-026-04038-3
+- 日期：2026-12-15
+- DOI：10.1038/d41586-026-04087-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04038-3
+- 链接：https://www.nature.com/articles/d41586-026-04087-8
 
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04038-3 An impassioned, provocative and wide-ranging account asks how increasingly smart machines are threatening democracy.
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8 AI data centres must account for seasonal water stress
 
-## 6. Beyond Marie Skłodowska-Curie: women in science need more than one role model
+## 6. Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism
 
 - 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/d41586-026-03458-5
+- 日期：2026-12-15
+- DOI：10.1038/s41586-026-11514-3
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03458-5
+- 链接：https://www.nature.com/articles/s41586-026-11514-3
 
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11514-3 Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism
 
-## 7. Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity
+## 7. What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution
 
 - 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/s41586-026-11404-8
+- 日期：2026-12-15
+- DOI：10.1038/d41586-026-04069-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11404-8
+- 链接：https://www.nature.com/articles/d41586-026-04069-w
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11404-8 Multiplexed CRISPR screens of paralogue gene pairs identify the E3 ubiquitin ligases RNF19A and RNF19B as functionally redundant tumour suppressors of antitumour immunity.
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference for their predictions.
 
-## 8. Young donor extracellular vesicles enhance mRNA vaccination in aged mice
+## 8. How I’m using AI to help biologists reinvent discovery
 
 - 期刊：Nature
-- 日期：2026-12-09
-- DOI：10.1038/s41586-026-11131-0
+- 日期：2026-12-15
+- DOI：10.1038/d41586-026-04040-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11131-0
+- 链接：https://www.nature.com/articles/d41586-026-04040-9
 
-摘要精简：Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11131-0 Extracellular vesicles from activated macrophages of young donors enhance mRNA vaccine responses in aged mice by transiently improving dendritic cell function.
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04040-9 A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines.
 
-## 9. HBMAP: Bayesian inference of neural circuits from barcoded projection mapping
+## 9. CRISPR was meant to transform medicine. What’s holding it back?
 
-- 期刊：Nature Methods
-- 日期：2026-12-14
-- DOI：10.1038/s41592-026-03354-w
+- 期刊：Nature
+- 日期：2026-12-15
+- DOI：10.1038/d41586-026-04036-5
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03354-w
+- 链接：https://www.nature.com/articles/d41586-026-04036-5
 
-摘要精简：Nature Methods, Published online: 14 December 2026; doi:10.1038/s41592-026-03354-w HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in...
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04036-5 Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.
 
-## 10. Massively parallel analysis of coding mutations with CodonPrime
+## 10. Is biology AI’s biggest challenge?
 
-- 期刊：Nature Methods
-- 日期：2026-12-14
-- DOI：10.1038/s41592-026-03364-8
+- 期刊：Nature
+- 日期：2026-12-15
+- DOI：10.1038/d41586-026-03979-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03364-8
+- 链接：https://www.nature.com/articles/d41586-026-03979-z
 
-摘要精简：Nature Methods, Published online: 14 December 2026; doi:10.1038/s41592-026-03364-8 CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing.
+摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03979-z Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists.
