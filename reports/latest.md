@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-15 19:46
+生成时间：2026-12-16 11:53
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Power to the PhDs: early-career researchers must organize for greater research autonomy
+## 1. How the oil crisis is reshaping the electric-vehicle transition
 
 - 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/d41586-026-04088-7
+- 日期：2026-12-16
+- DOI：10.1038/d41586-026-04032-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04088-7
+- 链接：https://www.nature.com/articles/d41586-026-04032-9
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7 Power to the PhDs: early-career researchers must organize for greater research autonomy
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04032-9 Technology has made rapid electrification possible, but political and industrial choices being made now will determine the pace, cost and benefits of the transition.
 
-## 2. Who gets trusted access to frontier AI during a disease outbreak?
+## 2. Is mathematics solved? How AI took over a field in four years
 
 - 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/d41586-026-04086-9
+- 日期：2026-12-14
+- DOI：10.1038/d41586-026-04090-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04086-9
+- 链接：https://www.nature.com/articles/d41586-026-04090-z
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04090-z And why it might be coming for your discipline next.
 
-## 3. Pay reviewers for quality, not just speed
+## 3. ‘Alien genius’: OpenAI’s latest maths claims stun researchers
 
 - 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/d41586-026-04089-6
+- 日期：2026-12-14
+- DOI：10.1038/d41586-026-04079-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04089-6
+- 链接：https://www.nature.com/articles/d41586-026-04079-8
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6 Pay reviewers for quality, not just speed
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.
 
-## 4. Reflections on the work of J. J. Thomson, who discovered electrons
+## 4. Daily briefing: What we learnt at the biggest AI conference in the world
 
 - 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/d41586-026-03728-2
+- 日期：2026-12-14
+- DOI：10.1038/d41586-026-04108-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03728-2
+- 链接：https://www.nature.com/articles/d41586-026-04108-6
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2 Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week’s pick from the Nature archive.
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04108-6 Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS, the biggest conference in probably the most influential field of science right now — artificial intelligence.
 
-## 5. AI data centres must account for seasonal water stress
+## 5. Measles must be eradicated globally — country-wide eliminations are too fragile
 
 - 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/d41586-026-04087-8
+- 日期：2026-12-14
+- DOI：10.1038/d41586-026-04033-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04087-8
+- 链接：https://www.nature.com/articles/d41586-026-04033-8
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8 AI data centres must account for seasonal water stress
+摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04033-8 Loss of the measles-free status for the United States must be a turning point for global conversations that aim higher.
 
-## 6. Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism
+## 6. Daily briefing: How immortal jellyfish wind back the clock
 
 - 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/s41586-026-11514-3
+- 日期：2026-12-11
+- DOI：10.1038/d41586-026-04081-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11514-3
+- 链接：https://www.nature.com/articles/d41586-026-04081-0
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11514-3 Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism
+摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04081-0 Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals. Plus, how tumour mutations can lead to cardiovascular symptoms and early evidence of...
 
-## 7. What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution
+## 7. Daily briefing: A map of the Milky Way’s ‘superbubbles’
 
 - 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/d41586-026-04069-w
+- 日期：2026-12-10
+- DOI：10.1038/d41586-026-04067-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04069-w
+- 链接：https://www.nature.com/articles/d41586-026-04067-y
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference for their predictions.
+摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04067-y A new chart helps to explain why gas and dust in our Galaxy fragment into complex filaments. Plus, an enzyme that could explain a lopsided biological legacy and the most common...
 
-## 8. How I’m using AI to help biologists reinvent discovery
+## 8. Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery
 
-- 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/d41586-026-04040-9
+- 期刊：Nature Methods
+- 日期：2026-12-16
+- DOI：10.1038/s41592-026-03394-2
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04040-9
+- 链接：https://www.nature.com/articles/s41592-026-03394-2
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04040-9 A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines.
+摘要精简：Nature Methods, Published online: 16 December 2026; doi:10.1038/s41592-026-03394-2 A caged oxytocin analog enables spatial and temporal control over oxytocin signaling, which can provide insights into maternal care as well as peripheral processes such as...
 
-## 9. CRISPR was meant to transform medicine. What’s holding it back?
+## 9. EVOKE: a guiding tool for the selection of methods to prepare extracellular vesicles from human biofluids
 
-- 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/d41586-026-04036-5
+- 期刊：Nature Methods
+- 日期：2026-12-16
+- DOI：10.1038/s41592-026-03300-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04036-5
+- 链接：https://www.nature.com/articles/s41592-026-03300-w
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04036-5 Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.
+摘要精简：Nature Methods, Published online: 16 December 2026; doi:10.1038/s41592-026-03300-w This study systematically analyzed 14 extracellular vesicle (EV) preparation methods and develops EVOKE, a resource that integrates more than 3 million data points to enable...
 
-## 10. Is biology AI’s biggest challenge?
+## 10. Large-scale single-cell long-read genomics enables high-resolution microbiome profiling
 
-- 期刊：Nature
-- 日期：2026-12-15
-- DOI：10.1038/d41586-026-03979-z
+- 期刊：Nature Methods
+- 日期：2026-12-16
+- DOI：10.1038/s41592-026-03360-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03979-z
+- 链接：https://www.nature.com/articles/s41592-026-03360-y
 
-摘要精简：Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03979-z Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists.
+摘要精简：Nature Methods, Published online: 16 December 2026; doi:10.1038/s41592-026-03360-y CAP-seq simplifies the sequencing of individual microbes at scale, enabling large-scale single-cell genomics of complex microbial communities.
