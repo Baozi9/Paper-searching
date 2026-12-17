@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-16 11:53
+生成时间：2026-12-17 06:26
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. How the oil crisis is reshaping the electric-vehicle transition
+## 1. Peptide cuts weight and appetite — without side effects of GLP-1 drugs
+
+- 期刊：Nature
+- 日期：2026-12-17
+- DOI：10.1038/d41586-026-04072-1
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04072-1
+
+摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.
+
+## 2. Gene-editing animal study retracted following death of child
+
+- 期刊：Nature
+- 日期：2026-12-17
+- DOI：10.1038/d41586-026-04134-4
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04134-4
+
+摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 Authors of animal study failed to mention that they gave the therapy to a girl in China who died.
+
+## 3. Light from a lonely planet hints at a trio of exomoons
 
 - 期刊：Nature
 - 日期：2026-12-16
-- DOI：10.1038/d41586-026-04032-9
+- DOI：10.1038/d41586-026-04075-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04032-9
+- 链接：https://www.nature.com/articles/d41586-026-04075-y
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04032-9 Technology has made rapid electrification possible, but political and industrial choices being made now will determine the pace, cost and benefits of the transition.
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04075-y Young, star-forming regions might be a good place to detect elusive extrasolar satellites.
 
-## 2. Is mathematics solved? How AI took over a field in four years
+## 4. Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3
 
 - 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/d41586-026-04090-z
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04090-z
-
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04090-z And why it might be coming for your discipline next.
-
-## 3. ‘Alien genius’: OpenAI’s latest maths claims stun researchers
-
-- 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/d41586-026-04079-8
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04079-8
-
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.
-
-## 4. Daily briefing: What we learnt at the biggest AI conference in the world
-
-- 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/d41586-026-04108-6
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04108-6
-
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04108-6 Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS, the biggest conference in probably the most influential field of science right now — artificial intelligence.
-
-## 5. Measles must be eradicated globally — country-wide eliminations are too fragile
-
-- 期刊：Nature
-- 日期：2026-12-14
-- DOI：10.1038/d41586-026-04033-8
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04033-8
-
-摘要精简：Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04033-8 Loss of the measles-free status for the United States must be a turning point for global conversations that aim higher.
-
-## 6. Daily briefing: How immortal jellyfish wind back the clock
-
-- 期刊：Nature
-- 日期：2026-12-11
-- DOI：10.1038/d41586-026-04081-0
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04081-0
-
-摘要精简：Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04081-0 Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals. Plus, how tumour mutations can lead to cardiovascular symptoms and early evidence of...
-
-## 7. Daily briefing: A map of the Milky Way’s ‘superbubbles’
-
-- 期刊：Nature
-- 日期：2026-12-10
-- DOI：10.1038/d41586-026-04067-y
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04067-y
-
-摘要精简：Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04067-y A new chart helps to explain why gas and dust in our Galaxy fragment into complex filaments. Plus, an enzyme that could explain a lopsided biological legacy and the most common...
-
-## 8. Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery
-
-- 期刊：Nature Methods
 - 日期：2026-12-16
-- DOI：10.1038/s41592-026-03394-2
+- DOI：10.1038/s41586-026-11526-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03394-2
+- 链接：https://www.nature.com/articles/s41586-026-11526-z
 
-摘要精简：Nature Methods, Published online: 16 December 2026; doi:10.1038/s41592-026-03394-2 A caged oxytocin analog enables spatial and temporal control over oxytocin signaling, which can provide insights into maternal care as well as peripheral processes such as...
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-z Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3
 
-## 9. EVOKE: a guiding tool for the selection of methods to prepare extracellular vesicles from human biofluids
+## 5. Europe embarks on human spaceflight programme in ‘historic’ move
 
-- 期刊：Nature Methods
+- 期刊：Nature
 - 日期：2026-12-16
-- DOI：10.1038/s41592-026-03300-w
+- DOI：10.1038/d41586-026-04137-1
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03300-w
+- 链接：https://www.nature.com/articles/d41586-026-04137-1
 
-摘要精简：Nature Methods, Published online: 16 December 2026; doi:10.1038/s41592-026-03300-w This study systematically analyzed 14 extracellular vesicle (EV) preparation methods and develops EVOKE, a resource that integrates more than 3 million data points to enable...
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.
 
-## 10. Large-scale single-cell long-read genomics enables high-resolution microbiome profiling
+## 6. Tyres on the road going round and round darken distant ice and snow
 
-- 期刊：Nature Methods
+- 期刊：Nature
 - 日期：2026-12-16
-- DOI：10.1038/s41592-026-03360-y
+- DOI：10.1038/d41586-026-04076-x
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03360-y
+- 链接：https://www.nature.com/articles/d41586-026-04076-x
 
-摘要精简：Nature Methods, Published online: 16 December 2026; doi:10.1038/s41592-026-03360-y CAP-seq simplifies the sequencing of individual microbes at scale, enabling large-scale single-cell genomics of complex microbial communities.
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04076-x Particles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.
+
+## 7. How 3D printing could reduce humanity’s ‘material footprint’
+
+- 期刊：Nature
+- 日期：2026-12-16
+- DOI：10.1038/d41586-026-03981-5
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03981-5
+
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03981-5 Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste metal that are produced worldwide.
+
+## 8. Why we need a science of selection
+
+- 期刊：Nature
+- 日期：2026-12-16
+- DOI：10.1038/d41586-026-04043-6
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04043-6
+
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6 In a world in which almost anything seems possible, people need to learn how to make the most effective choices.
+
+## 9. Superconductivity around 0 °C observed in ultra-high-pressure experiments
+
+- 期刊：Nature
+- 日期：2026-12-16
+- DOI：10.1038/d41586-026-03861-y
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03861-y
+
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03861-y Three papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions.
+
+## 10. The Nature Podcast festive spectacular 2026
+
+- 期刊：Nature
+- 日期：2026-12-16
+- DOI：10.1038/d41586-026-04138-0
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04138-0
+
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04138-0 Our annual feast of games, songs and hearing about the people who helped shape science this year.
