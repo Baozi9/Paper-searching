@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-18 05:48
+生成时间：2026-12-19 05:38
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Naked mole rats can breathe through their skin
+## 1. Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-04132-6
+- 日期：2026-12-18
+- DOI：10.1038/s41586-026-11216-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04132-6
+- 链接：https://www.nature.com/articles/s41586-026-11216-w
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6 A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria
 
-## 2. No oxygen? No problem! Simplifying the synthesis of anaerobic proteins
+## 2. Magical leaves and dug-up poetry: Books in brief
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-04022-x
+- 日期：2026-12-18
+- DOI：10.1038/d41586-026-04046-3
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04022-x
+- 链接：https://www.nature.com/articles/d41586-026-04046-3
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04022-x Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.
 
-## 3. What does Jason Arday’s death mean for sociology?
+## 3. Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-03873-8
+- 日期：2026-12-18
+- DOI：10.1038/s41586-026-11410-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03873-8
+- 链接：https://www.nature.com/articles/s41586-026-11410-w
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03873-8 Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene
 
-## 4. Scientists vow to protect academic freedom after far-right win in Germany
+## 4. Briefing Chat: What's in store for AI in 2027?
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-04053-4
+- 日期：2026-12-18
+- DOI：10.1038/d41586-026-04172-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04053-4
+- 链接：https://www.nature.com/articles/d41586-026-04172-y
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04053-4 Researchers warn that the Alternative for Germany party’s plans for universities and research could threaten academic freedom, although it remains unclear which policies will be...
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.
 
-## 5. Science in 2027: the discoveries to watch for in the coming year
+## 5. A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-03975-3
+- 日期：2026-12-18
+- DOI：10.1038/d41586-026-04162-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03975-3
+- 链接：https://www.nature.com/articles/d41586-026-04162-0
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03975-3 AI advances, groundbreaking drugs and another solar eclipse are among the developments set to shape research in the year ahead.
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.
 
-## 6. This Moon rock could be long-sought piece of lunar mantle
+## 6. The nostalgia trap
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-04158-w
+- 日期：2026-12-18
+- DOI：10.1038/d41586-026-04091-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04158-w
+- 链接：https://www.nature.com/articles/d41586-026-04091-y
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04158-w The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed.
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04091-y Better by design.
 
-## 7. Retinas, robots and rainforests: experts explain a year of remarkable science
+## 7. The setbacks that catapulted these 14 scientists to career success
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-03860-z
+- 日期：2026-12-18
+- DOI：10.1038/d41586-026-04073-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03860-z
+- 链接：https://www.nature.com/articles/d41586-026-04073-0
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News & Views published in 2026.
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0 Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.
 
-## 8. Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them
+## 8. Developing your grant-proposal playbook
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-04156-y
+- 日期：2026-12-18
+- DOI：10.1038/d41586-026-03778-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04156-y
+- 链接：https://www.nature.com/articles/d41586-026-03778-6
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally.
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03778-6 Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.
 
-## 9. Descriptor-guided coordination engineering for perovskite–CIGS tandems
+## 9. European research funding under threat as ‘runner up’ schemes face budget cuts
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/s41586-026-11536-x
+- 日期：2026-12-18
+- DOI：10.1038/d41586-026-03912-4
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11536-x
+- 链接：https://www.nature.com/articles/d41586-026-03912-4
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/s41586-026-11536-x Descriptor-guided coordination engineering for perovskite–CIGS tandems
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03912-4 Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.
 
-## 10. AI flags hundreds of papers with data seemingly created by random number generators
+## 10. The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere
 
 - 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-04116-6
+- 日期：2026-12-18
+- DOI：10.1038/d41586-026-04094-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04116-6
+- 链接：https://www.nature.com/articles/d41586-026-04094-9
 
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves.
+摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04094-9 Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.
