@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-20 05:31
+生成时间：2026-12-21 06:07
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. 100 Years of Attenborough: a festive song by Nature
-
-- 期刊：Nature
-- 日期：2026-12-19
-- DOI：10.1038/d41586-026-04164-y
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04164-y
-
-摘要精简：Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.
-
-## 2. Five AI discoveries from the world’s biggest machine-learning conference
-
-- 期刊：Nature
-- 日期：2026-12-18
-- DOI：10.1038/d41586-026-04106-8
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04106-8
-
-摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8 The inclusion of watermarking or random characters can change the accuracy of model outputs.
-
-## 3. Speed up retractions — or slow down publication
-
-- 期刊：Nature
-- 日期：2026-12-18
-- DOI：10.1038/d41586-026-04144-2
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04144-2
-
-摘要精简：Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04144-2 Journals are quick to promise rapid publication times. What if they had to do the same for corrections?
-
-## 4. Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample
-
-- 期刊：Nature
-- 日期：2026-12-17
-- DOI：10.1038/d41586-026-04168-8
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04168-8
-
-摘要精简：Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04168-8 An oddly shaped molecule targets the bacterium that causes tuberculosis. Plus, a milestone in superconductivity and the morality of creating ‘digital hells’.
-
-## 5. Superconductors achieve temperature milestone after decades
+## 1. The UN loses a science-focused leader at a time of peril
 
 - 期刊：Nature
 - 日期：2026-12-16
-- DOI：10.1038/d41586-026-04102-y
+- DOI：10.1038/d41586-026-03982-4
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04102-y
+- 链接：https://www.nature.com/articles/d41586-026-03982-4
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04102-y Three groups report a material that carries resistance-free electrical currents around water’s freezing point — but only under extreme pressures.
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03982-4 António Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December — at a point when countries are openly...
 
-## 6. Electron ‘ripples’ used to image altermagnetism
+## 2. Beware of creating digital hells: why decent treatment of AI matters for human safety
 
 - 期刊：Nature
 - 日期：2026-12-16
-- DOI：10.1038/d41586-026-03687-8
+- DOI：10.1038/d41586-026-04044-5
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03687-8
+- 链接：https://www.nature.com/articles/d41586-026-04044-5
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03687-8 The magnetic structure of altermagnets, the unusual qualities of which make them attractive for controlling electrons, have been imaged with atomic-scale resolution.
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04044-5 Conscious or not, artificial-intelligence models could come to view some of their training and testing methods as torture. As they grow stronger, we shouldn’t expect them to tolerate...
 
-## 7. Daily briefing: What’s holding back CRISPR?
+## 3. Why science needs a new deal with technology companies
 
 - 期刊：Nature
 - 日期：2026-12-16
-- DOI：10.1038/d41586-026-04159-9
+- DOI：10.1038/d41586-026-04047-2
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04159-9
+- 链接：https://www.nature.com/articles/d41586-026-04047-2
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04159-9 The technology has the potential to transform medicine — so why hasn’t it? Plus, Europe wants to launch its own crewed space missions and a United Nations after António Guterres.
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04047-2 As research partnerships between academia and social media platforms expand to include AI firms, scientists urgently need clear ground rules to protect scientific independence.
 
-## 8. Old blood stem cells act young again after a course of a natural peptide
+## 4. An atlas of connections in the mouse brain at a single-neuron resolution
 
 - 期刊：Nature
 - 日期：2026-12-16
-- DOI：10.1038/d41586-026-04074-z
+- DOI：10.1038/d41586-026-03690-z
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04074-z
+- 链接：https://www.nature.com/articles/d41586-026-03690-z
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04074-z A molecule made by pain-sensing nerves restores youthful function in aged blood stem cells.
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.
 
-## 9. Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes
+## 5. The UN is in turmoil — here’s how that could harm science
 
 - 期刊：Nature
 - 日期：2026-12-16
-- DOI：10.1038/d41586-026-03701-z
+- DOI：10.1038/d41586-026-04035-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03701-z
+- 链接：https://www.nature.com/articles/d41586-026-04035-6
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03701-z The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives. Genomic analysis of two living priapulids shows that they evolved...
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04035-6 As the United Nations struggles to choose its next leader, researchers fear for the future of global scientific collaboration.
 
-## 10. ‘Alien’s-eye view’ of Earth could be used to find other habitable planets
+## 6. A mysterious mutational signature in humans arises from resolving DNA damage
 
 - 期刊：Nature
 - 日期：2026-12-16
-- DOI：10.1038/d41586-026-03857-8
+- DOI：10.1038/d41586-026-03936-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03857-8
+- 链接：https://www.nature.com/articles/d41586-026-03936-w
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03857-8 Space-based telescope observations of Earth have identified the telltale glint of its ocean. Applying this discovery to distant planets could find those capable of supporting life.
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03936-w A mathematical model of mutation formation has been developed and its predictions tested using genomic data. It shows that one of the most common mutational signatures in human...
+
+## 7. The moon’s errant thief
+
+- 期刊：Nature
+- 日期：2026-12-16
+- DOI：10.1038/d41586-026-04052-5
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04052-5
+
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04052-5 A rare gift.
+
+## 8. Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field
+
+- 期刊：Nature
+- 日期：2026-12-16
+- DOI：10.1038/d41586-026-04104-w
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-04104-w
+
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04104-w The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria.
+
+## 9. Gene therapy improves signs of a severe genetic form of autism in animal models
+
+- 期刊：Nature
+- 日期：2026-12-16
+- DOI：10.1038/d41586-026-03955-7
+- 来源：rss
+- 链接：https://www.nature.com/articles/d41586-026-03955-7
+
+摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a...
+
+## 10. Author Correction: Benchmarking single-cell multi-modal data integrations
+
+- 期刊：Nature Methods
+- 日期：2026-12-20
+- DOI：10.1038/s41592-026-03425-y
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41592-026-03425-y
+
+摘要精简：Nature Methods, Published online: 20 December 2026; doi:10.1038/s41592-026-03425-y Author Correction: Benchmarking single-cell multi-modal data integrations
