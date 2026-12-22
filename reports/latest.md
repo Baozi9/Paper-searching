@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-21 06:07
+生成时间：2026-12-22 06:58
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. The UN loses a science-focused leader at a time of peril
+## 1. Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes
 
 - 期刊：Nature
-- 日期：2026-12-16
-- DOI：10.1038/d41586-026-03982-4
+- 日期：2026-12-21
+- DOI：10.1038/s41586-026-11555-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03982-4
+- 链接：https://www.nature.com/articles/s41586-026-11555-8
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03982-4 António Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December — at a point when countries are openly...
+摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes
 
-## 2. Beware of creating digital hells: why decent treatment of AI matters for human safety
+## 2. Rest Ye Merry, Scientists: a song for this year's science news
 
 - 期刊：Nature
-- 日期：2026-12-16
-- DOI：10.1038/d41586-026-04044-5
+- 日期：2026-12-21
+- DOI：10.1038/d41586-026-04166-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04044-5
+- 链接：https://www.nature.com/articles/d41586-026-04166-w
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04044-5 Conscious or not, artificial-intelligence models could come to view some of their training and testing methods as torture. As they grow stronger, we shouldn’t expect them to tolerate...
+摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style.
 
-## 3. Why science needs a new deal with technology companies
+## 3. US NSF pushes for fast-track PhDs for science students
 
 - 期刊：Nature
-- 日期：2026-12-16
-- DOI：10.1038/d41586-026-04047-2
+- 日期：2026-12-21
+- DOI：10.1038/d41586-026-04133-5
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04047-2
+- 链接：https://www.nature.com/articles/d41586-026-04133-5
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04047-2 As research partnerships between academia and social media platforms expand to include AI firms, scientists urgently need clear ground rules to protect scientific independence.
+摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.
 
-## 4. An atlas of connections in the mouse brain at a single-neuron resolution
+## 4. How to spot the career wins sitting in your inbox
 
 - 期刊：Nature
-- 日期：2026-12-16
-- DOI：10.1038/d41586-026-03690-z
+- 日期：2026-12-21
+- DOI：10.1038/d41586-026-03968-2
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03690-z
+- 链接：https://www.nature.com/articles/d41586-026-03968-2
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.
+摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2 Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.
 
-## 5. The UN is in turmoil — here’s how that could harm science
+## 5. Author Correction: Towards autonomous medical artificial intelligence agents
 
 - 期刊：Nature
-- 日期：2026-12-16
-- DOI：10.1038/d41586-026-04035-6
+- 日期：2026-12-21
+- DOI：10.1038/s41586-026-11551-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04035-6
+- 链接：https://www.nature.com/articles/s41586-026-11551-y
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04035-6 As the United Nations struggles to choose its next leader, researchers fear for the future of global scientific collaboration.
+摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents
 
-## 6. A mysterious mutational signature in humans arises from resolving DNA damage
+## 6. Artifical general intelligence is coming: taming it will require democratic reforms
 
 - 期刊：Nature
-- 日期：2026-12-16
-- DOI：10.1038/d41586-026-03936-w
+- 日期：2026-12-21
+- DOI：10.1038/d41586-026-04045-4
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03936-w
+- 链接：https://www.nature.com/articles/d41586-026-04045-4
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03936-w A mathematical model of mutation formation has been developed and its predictions tested using genomic data. It shows that one of the most common mutational signatures in human...
+摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.
 
-## 7. The moon’s errant thief
+## 7. Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny
 
 - 期刊：Nature
-- 日期：2026-12-16
-- DOI：10.1038/d41586-026-04052-5
+- 日期：2026-12-21
+- DOI：10.1038/d41586-026-04177-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04052-5
+- 链接：https://www.nature.com/articles/d41586-026-04177-7
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04052-5 A rare gift.
+摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04177-7 The company has already filed patent applications related to some of its early findings from the initiative.
 
-## 8. Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field
+## 8. Microbe mug shots: what drawing cartoons taught me about communicating science
 
 - 期刊：Nature
-- 日期：2026-12-16
-- DOI：10.1038/d41586-026-04104-w
+- 日期：2026-12-21
+- DOI：10.1038/d41586-026-03477-2
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04104-w
+- 链接：https://www.nature.com/articles/d41586-026-03477-2
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04104-w The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria.
+摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03477-2 Marta Tufet used her decades of experience in global health to make illustrations that became a viral hit.
 
-## 9. Gene therapy improves signs of a severe genetic form of autism in animal models
+## 9. Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance
 
 - 期刊：Nature
-- 日期：2026-12-16
-- DOI：10.1038/d41586-026-03955-7
+- 日期：2026-12-21
+- DOI：10.1038/d41586-026-04135-3
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03955-7
+- 链接：https://www.nature.com/articles/d41586-026-04135-3
 
-摘要精简：Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a...
+摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04135-3 Those who participate in trials of cell and gene therapies — especially children — need better protection.
 
-## 10. Author Correction: Benchmarking single-cell multi-modal data integrations
+## 10. A rather atypical postdoc: co-developing an electron microscope tailored to cryo-EM
 
 - 期刊：Nature Methods
-- 日期：2026-12-20
-- DOI：10.1038/s41592-026-03425-y
+- 日期：2026-12-21
+- DOI：10.1038/s41592-026-03407-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03425-y
+- 链接：https://www.nature.com/articles/s41592-026-03407-0
 
-摘要精简：Nature Methods, Published online: 20 December 2026; doi:10.1038/s41592-026-03425-y Author Correction: Benchmarking single-cell multi-modal data integrations
+摘要精简：Nature Methods, Published online: 21 December 2026; doi:10.1038/s41592-026-03407-0 Two postdoctoral fellows have shaped a project from its early phases to a finished prototype of a transmission electron microscope
