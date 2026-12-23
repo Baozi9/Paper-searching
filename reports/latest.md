@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-22 06:58
+生成时间：2026-12-23 06:26
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes
+## 1. Job satisfaction trends need a closer look
 
 - 期刊：Nature
-- 日期：2026-12-21
-- DOI：10.1038/s41586-026-11555-8
+- 日期：2026-12-22
+- DOI：10.1038/d41586-026-04182-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11555-8
+- 链接：https://www.nature.com/articles/d41586-026-04182-w
 
-摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes
+摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w Job satisfaction trends need a closer look
 
-## 2. Rest Ye Merry, Scientists: a song for this year's science news
+## 2. What is the function of consciousness? The answer could shape AI
 
 - 期刊：Nature
-- 日期：2026-12-21
-- DOI：10.1038/d41586-026-04166-w
+- 日期：2026-12-22
+- DOI：10.1038/d41586-026-04185-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04166-w
+- 链接：https://www.nature.com/articles/d41586-026-04185-7
 
-摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style.
+摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI
 
-## 3. US NSF pushes for fast-track PhDs for science students
+## 3. Scientific responsibility does not end at publication
 
 - 期刊：Nature
-- 日期：2026-12-21
-- DOI：10.1038/d41586-026-04133-5
+- 日期：2026-12-22
+- DOI：10.1038/d41586-026-04183-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04133-5
+- 链接：https://www.nature.com/articles/d41586-026-04183-9
 
-摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.
+摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9 Scientific responsibility does not end at publication
 
-## 4. How to spot the career wins sitting in your inbox
+## 4. Spider bites in the spotlight
 
 - 期刊：Nature
-- 日期：2026-12-21
-- DOI：10.1038/d41586-026-03968-2
+- 日期：2026-12-22
+- DOI：10.1038/d41586-026-03729-1
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03968-2
+- 链接：https://www.nature.com/articles/d41586-026-03729-1
 
-摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2 Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.
+摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1 Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.
 
-## 5. Author Correction: Towards autonomous medical artificial intelligence agents
+## 5. Journals mustn’t penalize authors who use AI for language support
 
 - 期刊：Nature
-- 日期：2026-12-21
-- DOI：10.1038/s41586-026-11551-y
+- 日期：2026-12-22
+- DOI：10.1038/d41586-026-04184-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11551-y
+- 链接：https://www.nature.com/articles/d41586-026-04184-8
 
-摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents
+摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8 Journals mustn’t penalize authors who use AI for language support
 
-## 6. Artifical general intelligence is coming: taming it will require democratic reforms
+## 6. ‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science
 
 - 期刊：Nature
-- 日期：2026-12-21
-- DOI：10.1038/d41586-026-04045-4
+- 日期：2026-12-22
+- DOI：10.1038/d41586-026-03980-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04045-4
+- 链接：https://www.nature.com/articles/d41586-026-03980-6
 
-摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.
+摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03980-6 Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it...
 
-## 7. Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny
+## 7. Fixing a hole in vertebrate evolution
 
 - 期刊：Nature
-- 日期：2026-12-21
-- DOI：10.1038/d41586-026-04177-7
+- 日期：2026-12-22
+- DOI：10.1038/d41586-026-04097-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04177-7
+- 链接：https://www.nature.com/articles/d41586-026-04097-6
 
-摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04177-7 The company has already filed patent applications related to some of its early findings from the initiative.
+摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04097-6 The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces.
 
-## 8. Microbe mug shots: what drawing cartoons taught me about communicating science
-
-- 期刊：Nature
-- 日期：2026-12-21
-- DOI：10.1038/d41586-026-03477-2
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03477-2
-
-摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03477-2 Marta Tufet used her decades of experience in global health to make illustrations that became a viral hit.
-
-## 9. Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance
-
-- 期刊：Nature
-- 日期：2026-12-21
-- DOI：10.1038/d41586-026-04135-3
-- 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04135-3
-
-摘要精简：Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04135-3 Those who participate in trials of cell and gene therapies — especially children — need better protection.
-
-## 10. A rather atypical postdoc: co-developing an electron microscope tailored to cryo-EM
+## 8. mTRACE: modification-enabled tracking of RNA-associated cellular events
 
 - 期刊：Nature Methods
-- 日期：2026-12-21
-- DOI：10.1038/s41592-026-03407-0
+- 日期：2026-12-22
+- DOI：10.1038/s41592-026-03363-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03407-0
+- 链接：https://www.nature.com/articles/s41592-026-03363-9
 
-摘要精简：Nature Methods, Published online: 21 December 2026; doi:10.1038/s41592-026-03407-0 Two postdoctoral fellows have shaped a project from its early phases to a finished prototype of a transmission electron microscope
+摘要精简：Nature Methods, Published online: 22 December 2026; doi:10.1038/s41592-026-03363-9 mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes.
+
+## 9. Cellpose4: improved generalization for biological segmentation
+
+- 期刊：Nature Methods
+- 日期：2026-12-22
+- DOI：10.1038/s41592-026-03283-8
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41592-026-03283-8
+
+摘要精简：Nature Methods, Published online: 22 December 2026; doi:10.1038/s41592-026-03283-8 Cellpose4 enables segmentation of targets in biological microscopy images with strong generalization to unseen images and improved ease of use, which is particularly intended...
+
+## 10. Evaluating variant effect prediction across viruses
+
+- 期刊：Nature Methods
+- 日期：2026-12-22
+- DOI：10.1038/s41592-026-03256-x
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41592-026-03256-x
+
+摘要精简：Nature Methods, Published online: 22 December 2026; doi:10.1038/s41592-026-03256-x This Analysis presents EVEREST, a framework for virus-specific, large-scale comparison of variant effect predictors. The reliability metric was calibrated using 45...
