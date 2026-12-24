@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-23 06:26
+生成时间：2026-12-24 06:36
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Job satisfaction trends need a closer look
+## 1. Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026
 
 - 期刊：Nature
-- 日期：2026-12-22
-- DOI：10.1038/d41586-026-04182-w
+- 日期：2026-12-23
+- DOI：10.1038/d41586-026-03924-0
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04182-w
+- 链接：https://www.nature.com/articles/d41586-026-03924-0
 
-摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w Job satisfaction trends need a closer look
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.
 
-## 2. What is the function of consciousness? The answer could shape AI
+## 2. Stabilizing low work function by basic phenoxides for organic photovoltaics
 
 - 期刊：Nature
-- 日期：2026-12-22
-- DOI：10.1038/d41586-026-04185-7
+- 日期：2026-12-23
+- DOI：10.1038/s41586-026-11569-2
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04185-7
+- 链接：https://www.nature.com/articles/s41586-026-11569-2
 
-摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics
 
-## 3. Scientific responsibility does not end at publication
+## 3. Defective human somitogenesis in the absence of HOX genes
 
 - 期刊：Nature
-- 日期：2026-12-22
-- DOI：10.1038/d41586-026-04183-9
+- 日期：2026-12-23
+- DOI：10.1038/s41586-026-11564-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04183-9
+- 链接：https://www.nature.com/articles/s41586-026-11564-7
 
-摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9 Scientific responsibility does not end at publication
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes
 
-## 4. Spider bites in the spotlight
+## 4. Ancient teeth in southern China are from an unresolved hominin lineage
 
 - 期刊：Nature
-- 日期：2026-12-22
-- DOI：10.1038/d41586-026-03729-1
+- 日期：2026-12-23
+- DOI：10.1038/d41586-026-03609-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03729-1
+- 链接：https://www.nature.com/articles/d41586-026-03609-8
 
-摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1 Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic...
 
-## 5. Journals mustn’t penalize authors who use AI for language support
+## 5. Robotic telesurgery brings surgical expertise across continents
 
 - 期刊：Nature
-- 日期：2026-12-22
-- DOI：10.1038/d41586-026-04184-8
+- 日期：2026-12-23
+- DOI：10.1038/d41586-026-03946-8
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04184-8
+- 链接：https://www.nature.com/articles/d41586-026-03946-8
 
-摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8 Journals mustn’t penalize authors who use AI for language support
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with...
 
-## 6. ‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science
+## 6. Improving our historical record
 
 - 期刊：Nature
-- 日期：2026-12-22
-- DOI：10.1038/d41586-026-03980-6
+- 日期：2026-12-23
+- DOI：10.1038/d41586-026-04093-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03980-6
+- 链接：https://www.nature.com/articles/d41586-026-04093-w
 
-摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03980-6 Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it...
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.
 
-## 7. Fixing a hole in vertebrate evolution
+## 7. Climate change is causing more clouds to form at night — amplifying global warming
 
 - 期刊：Nature
-- 日期：2026-12-22
-- DOI：10.1038/d41586-026-04097-6
+- 日期：2026-12-23
+- DOI：10.1038/d41586-026-04180-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04097-6
+- 链接：https://www.nature.com/articles/d41586-026-04180-y
 
-摘要精简：Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04097-6 The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces.
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.
 
-## 8. mTRACE: modification-enabled tracking of RNA-associated cellular events
+## 8. ‘Everybody could become a PI’: Google research chief on how AI is changing science
 
-- 期刊：Nature Methods
-- 日期：2026-12-22
-- DOI：10.1038/s41592-026-03363-9
+- 期刊：Nature
+- 日期：2026-12-23
+- DOI：10.1038/d41586-026-04157-x
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03363-9
+- 链接：https://www.nature.com/articles/d41586-026-04157-x
 
-摘要精简：Nature Methods, Published online: 22 December 2026; doi:10.1038/s41592-026-03363-9 mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes.
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.
 
-## 9. Cellpose4: improved generalization for biological segmentation
+## 9. AI can use smartwatch signals to detect high blood pressure
 
-- 期刊：Nature Methods
-- 日期：2026-12-22
-- DOI：10.1038/s41592-026-03283-8
+- 期刊：Nature
+- 日期：2026-12-23
+- DOI：10.1038/d41586-026-03871-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03283-8
+- 链接：https://www.nature.com/articles/d41586-026-03871-w
 
-摘要精简：Nature Methods, Published online: 22 December 2026; doi:10.1038/s41592-026-03283-8 Cellpose4 enables segmentation of targets in biological microscopy images with strong generalization to unseen images and improved ease of use, which is particularly intended...
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03871-w An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during everyday use. The...
 
-## 10. Evaluating variant effect prediction across viruses
+## 10. PubPeer to pay moderators as numbers of comments climb
 
-- 期刊：Nature Methods
-- 日期：2026-12-22
-- DOI：10.1038/s41592-026-03256-x
+- 期刊：Nature
+- 日期：2026-12-23
+- DOI：10.1038/d41586-026-04105-9
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41592-026-03256-x
+- 链接：https://www.nature.com/articles/d41586-026-04105-9
 
-摘要精简：Nature Methods, Published online: 22 December 2026; doi:10.1038/s41592-026-03256-x This Analysis presents EVEREST, a framework for virus-specific, large-scale comparison of variant effect predictors. The reliability metric was calibrated using 45...
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.
