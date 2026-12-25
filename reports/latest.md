@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-24 06:36
+生成时间：2026-12-25 06:50
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026
+## 1. ‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/d41586-026-03924-0
+- DOI：10.1038/d41586-026-04096-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03924-0
+- 链接：https://www.nature.com/articles/d41586-026-04096-7
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.
 
-## 2. Stabilizing low work function by basic phenoxides for organic photovoltaics
+## 2. An increasing number of papers are citing articles that don’t exist — and AI is to blame
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/s41586-026-11569-2
+- DOI：10.1038/d41586-026-03957-5
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11569-2
+- 链接：https://www.nature.com/articles/d41586-026-03957-5
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03957-5 A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up.
 
-## 3. Defective human somitogenesis in the absence of HOX genes
+## 3. Toxic TDP-43 protein rewrites the Alzheimer’s script
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/s41586-026-11564-7
+- DOI：10.1038/d41586-026-03858-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11564-7
+- 链接：https://www.nature.com/articles/d41586-026-03858-7
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.
 
-## 4. Ancient teeth in southern China are from an unresolved hominin lineage
+## 4. Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/d41586-026-03609-8
+- DOI：10.1038/s41586-026-11573-6
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03609-8
+- 链接：https://www.nature.com/articles/s41586-026-11573-6
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic...
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics
 
-## 5. Robotic telesurgery brings surgical expertise across continents
+## 5. Lost in the machine: what AI still can’t translate
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/d41586-026-03946-8
+- DOI：10.1038/d41586-026-04021-y
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03946-8
+- 链接：https://www.nature.com/articles/d41586-026-04021-y
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with...
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.
 
-## 6. Improving our historical record
+## 6. Brain cells that insulate nerves can switch into a damaging state — and back again
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/d41586-026-04093-w
+- DOI：10.1038/d41586-026-03943-x
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04093-w
+- 链接：https://www.nature.com/articles/d41586-026-03943-x
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin,...
 
-## 7. Climate change is causing more clouds to form at night — amplifying global warming
+## 7. Poor outcomes in colon cancer when tissue and cell state change together
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/d41586-026-04180-y
+- DOI：10.1038/d41586-026-03863-w
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04180-y
+- 链接：https://www.nature.com/articles/d41586-026-03863-w
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03863-w Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue...
 
-## 8. ‘Everybody could become a PI’: Google research chief on how AI is changing science
+## 8. Scientists keep using the wrong antibodies: three ways to fix the problem
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/d41586-026-04157-x
+- DOI：10.1038/d41586-026-03321-7
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04157-x
+- 链接：https://www.nature.com/articles/d41586-026-03321-7
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7 Using reagents incorrectly wastes time and resources and can misdirect research.
 
-## 9. AI can use smartwatch signals to detect high blood pressure
+## 9. Rapid neocortical network changes via dendritic plateau-induced plasticity
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/d41586-026-03871-w
+- DOI：10.1038/s41586-026-11435-1
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03871-w
+- 链接：https://www.nature.com/articles/s41586-026-11435-1
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03871-w An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during everyday use. The...
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11435-1 Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during...
 
-## 10. PubPeer to pay moderators as numbers of comments climb
+## 10. Versatile photonic integration of modulation-free stabilized lasers
 
 - 期刊：Nature
 - 日期：2026-12-23
-- DOI：10.1038/d41586-026-04105-9
+- DOI：10.1038/s41586-026-11487-3
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04105-9
+- 链接：https://www.nature.com/articles/s41586-026-11487-3
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.
+摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11487-3 A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical...
