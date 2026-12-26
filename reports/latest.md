@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-25 06:50
+生成时间：2026-12-26 06:31
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. ‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme
+## 1. A bestiary of our new familiars
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/d41586-026-04096-7
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.aek9760
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04096-7
+- 链接：https://www.science.org/doi/abs/10.1126/science.aek9760?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.
+摘要精简：Science, Volume 394, Issue 6831, Page 1413-1413, December 2026.
 
-## 2. An increasing number of papers are citing articles that don’t exist — and AI is to blame
+## 2. The rise of Latin American development theory
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/d41586-026-03957-5
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.ael5829
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03957-5
+- 链接：https://www.science.org/doi/abs/10.1126/science.ael5829?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03957-5 A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up.
+摘要精简：Science, Volume 394, Issue 6831, Page 1414-1414, December 2026.
 
-## 3. Toxic TDP-43 protein rewrites the Alzheimer’s script
+## 3. High-resolution nerve bioelectronics for monitoring and control of pelvic organ function
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/d41586-026-03858-7
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.aee0655
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03858-7
+- 链接：https://www.science.org/doi/abs/10.1126/science.aee0655?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.
+摘要精简：Science, Volume 394, Issue 6831, December 2026.
 
-## 4. Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics
+## 4. Templating and confining calcium phosphate mineralization within designed protein assemblies
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/s41586-026-11573-6
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.aef2946
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11573-6
+- 链接：https://www.science.org/doi/abs/10.1126/science.aef2946?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics
+摘要精简：Science, Volume 394, Issue 6831, December 2026.
 
-## 5. Lost in the machine: what AI still can’t translate
+## 5. Programmed mineralization of metal oxides by de novo–designed protein templates
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/d41586-026-04021-y
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.aef4193
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-04021-y
+- 链接：https://www.science.org/doi/abs/10.1126/science.aef4193?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.
+摘要精简：Science, Volume 394, Issue 6831, December 2026.
 
-## 6. Brain cells that insulate nerves can switch into a damaging state — and back again
+## 6. Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/d41586-026-03943-x
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.aeh5191
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03943-x
+- 链接：https://www.science.org/doi/abs/10.1126/science.aeh5191?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin,...
+摘要精简：Science, Volume 394, Issue 6831, Page 1475-1479, December 2026.
 
-## 7. Poor outcomes in colon cancer when tissue and cell state change together
+## 7. Zero-shot de novo design of a metalloenzyme
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/d41586-026-03863-w
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.aej3009
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03863-w
+- 链接：https://www.science.org/doi/abs/10.1126/science.aej3009?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03863-w Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue...
+摘要精简：Science, Volume 394, Issue 6831, December 2026.
 
-## 8. Scientists keep using the wrong antibodies: three ways to fix the problem
+## 8. Remote entanglement of solid-state spin qubits integrated in broadband waveguides
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/d41586-026-03321-7
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.aej9605
 - 来源：rss
-- 链接：https://www.nature.com/articles/d41586-026-03321-7
+- 链接：https://www.science.org/doi/abs/10.1126/science.aej9605?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7 Using reagents incorrectly wastes time and resources and can misdirect research.
+摘要精简：Science, Volume 394, Issue 6831, Page 1480-1484, December 2026.
 
-## 9. Rapid neocortical network changes via dendritic plateau-induced plasticity
+## 9. Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/s41586-026-11435-1
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.aeg3532
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11435-1
+- 链接：https://www.science.org/doi/abs/10.1126/science.aeg3532?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11435-1 Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during...
+摘要精简：Science, Volume 394, Issue 6831, December 2026.
 
-## 10. Versatile photonic integration of modulation-free stabilized lasers
+## 10. Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction
 
-- 期刊：Nature
-- 日期：2026-12-23
-- DOI：10.1038/s41586-026-11487-3
+- 期刊：Science
+- 日期：2026-12-24
+- DOI：10.1126/science.aeh3926
 - 来源：rss
-- 链接：https://www.nature.com/articles/s41586-026-11487-3
+- 链接：https://www.science.org/doi/abs/10.1126/science.aeh3926?af=R
 
-摘要精简：Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11487-3 A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical...
+摘要精简：Science, Volume 394, Issue 6831, Page 1454-1460, December 2026.
