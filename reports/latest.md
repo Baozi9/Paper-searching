@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2026-12-30 07:04
+生成时间：2026-12-31 07:08
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa
-
-- 期刊：Nature Communications
-- 日期：2026-12-24
-- DOI：10.1038/s41467-026-80804-1
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41467-026-80804-1
-
-摘要精简：Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80804-1 How the CMG helicase is activated during replication initiation is poorly understood. Here, the authors use single-molecule imaging and ensemble biochemistry to show...
-
-## 2. Prioritizing healthcare workers for Lassa fever vaccination in Nigeria
-
-- 期刊：Nature Communications
-- 日期：2026-12-24
-- DOI：10.1038/s41467-026-80922-w
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41467-026-80922-w
-
-摘要精简：Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80922-w This work estimates the burden of Lassa fever in Nigerian healthcare workers. Per-dose benefits of a hypothetical vaccine are predicted to be three times greater when...
-
-## 3. Cross-sectional study of highly pathogenic avian influenza H5 virus exposure among goats and sheep in Pakistan
-
-- 期刊：Nature Communications
-- 日期：2026-12-24
-- DOI：10.1038/s41467-026-80927-5
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41467-026-80927-5
-
-摘要精简：Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80927-5 Authors show serological evidence of exposure in goats and sheep to highly pathogenic avian influenza H5N1 in Pakistan. This highlights that small ruminants are...
-
-## 4. Hydrogen-spillover-mediated electrochemical reductive extraction of uranium from seawater at low voltage
-
-- 期刊：Nature Communications
-- 日期：2026-12-24
-- DOI：10.1038/s41467-026-80595-5
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41467-026-80595-5
-
-摘要精简：Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80595-5 A system utilizing a hydrogen spillover-mediated strategy achieves 96.6% uranium extraction from 10 L of natural seawater within 24 h at a low cell voltage of 0.7 V,...
-
-## 5. Feeding-mode-defined microbial communities modulate prebiotic responses and alter colonic motility in early life
-
-- 期刊：Nature Communications
-- 日期：2026-12-24
-- DOI：10.1038/s41467-026-80857-2
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41467-026-80857-2
-
-摘要精简：Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80857-2 Here, using donor-derived infant faecal fermentations, the authors show that prebiotics modulate microbial communities differently depending on whether infants are...
-
-## 6. Thresholds modulate the global-scale coupling between spring phenology and drought
-
-- 期刊：Nature Communications
-- 日期：2026-12-24
-- DOI：10.1038/s41467-026-80812-1
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41467-026-80812-1
-
-摘要精简：Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80812-1 Drought effects on spring vegetation phenology remain unclear globally. This study suggests that drought-phenology coupling and its optimal drought timescale exhibit...
-
-## 7. Activation-free gas sensing via physisorption-engineered van der Waals nanoarchitectures
-
-- 期刊：Nature Communications
-- 日期：2026-12-24
-- DOI：10.1038/s41467-026-80704-4
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41467-026-80704-4
-
-摘要精简：Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80704-4 The authors demonstrate activation-free room temperature NO2 sensing using a 3D van der Waals nanoarchitecture that increases accessible surface area and strengthens...
-
-## 8. Cell-autonomous immunity targets mitochondria in moyamoya disease
-
-- 期刊：Nature Communications
-- 日期：2026-12-24
-- DOI：10.1038/s41467-026-80809-w
-- 来源：rss
-- 链接：https://www.nature.com/articles/s41467-026-80809-w
-
-摘要精简：Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80809-w The authors propose that the long-sought cause of cerebrovascular moyamoya disease lies in the misdirection of a cellular defense mechanism from invading pathogens...
-
-## 9. Architectures of genetic therapy: Innovation in epilepsy
+## 1. A multi-tissue genomic resource for amyotrophic lateral sclerosis
 
 - 期刊：Cell
-- 日期：2026-12-24
+- 日期：2026-12-30
 - DOI：未获取
 - 来源：rss
-- 链接：https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes
+- 链接：https://www.cell.com/cell/fulltext/S0092-8674(26)01454-6?rss=yes
 
-摘要精简：In a recent NEJM Correspondence, Dai et al. present a first-in-human trial using intrahippocampal delivery of an AAV-encoded inhibitory chemogenetic receptor, reducing seizure frequency by 92.6% in three adults with temporal lobe epilepsy. This Preview...
+摘要精简：The NYGC ALS Consortium resource pairs whole-genome sequencing from 4,746 donors with postmortem tissue RNA sequencing across 8 brain and spinal cord regions. The openly shared dataset reveals tissue-specific disease signatures and links genetic variants to...
 
-## 10. A vitamin checkpoint for antitumor CD8+ T cells
+## 2. From photosystem I assembly to thermotolerance: The role of PSA3
 
-- 期刊：Cell
-- 日期：2026-12-24
+- 期刊：Cell Reports
+- 日期：2026-12-28
 - DOI：未获取
 - 来源：rss
-- 链接：https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes
+- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01684-0?rss=yes
 
-摘要精简：In this issue of Cell, Chen and colleagues identify vitamin B2 (VB2) competition as a mechanism of metabolic immune evasion. Differential expression of VB2 transporters between tumor cells and CD8⁺ T cells limits T cell nutrient uptake, weakens antioxidant...
+摘要精简：Xiao et al. identify OsPSA3 as a key factor in photosystem I assembly in rice. OsPSA3 promotes the integration of the stromal subunits PsaD and PsaE, thereby maintaining photosystem I integrity and supporting cyclic electron flow under heat stress.
+
+## 3. Inside out: How periodic scaffolds protect the nervous system
+
+- 期刊：Cell Reports
+- 日期：2026-12-28
+- DOI：未获取
+- 来源：rss
+- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01619-0?rss=yes
+
+摘要精简：Bonacossa-Pereira et al. examine how membrane periodic scaffolds function to maintain axonal integrity. This review highlights classical axonal-intrinsic mechanics with a strong focus on newly discovered extrinsic functions to outline emerging mechanisms of...
+
+## 4. Phosphorylation-regulated phase separation of nemo-like kinase suppresses hepatocellular carcinoma by inactivating oncogenic ETV4
+
+- 期刊：Cell Reports
+- 日期：2026-12-26
+- DOI：未获取
+- 来源：rss
+- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01622-0?rss=yes
+
+摘要精简：Peng et al. show that the N-terminal IDR of NLK drives phase-separated condensate formation, suppressing hepatocellular carcinoma (HCC) progression. Ser522 phosphorylation regulates dynamic condensate assembly, enabling NLK condensates to recruit and...
+
+## 5. Circadian drugs disrupt mitochondrial integrity and sensitize cancer cells to radiation and PPARγ antagonism
+
+- 期刊：Cell Reports
+- 日期：2026-12-26
+- DOI：未获取
+- 来源：rss
+- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01624-4?rss=yes
+
+摘要精简：Ozkan et al. demonstrate that low-dose circadian clock-targeting drugs reshape the colorectal cancer microenvironment by disrupting mitochondrial dynamics. This compromises tumor respiration, induces lipid storage, and exposes distinct actionable...
+
+## 6. Cytomegaloviral activity reprograms myeloid cells to promote brain metastasis progression
+
+- 期刊：Cell Reports
+- 日期：2026-12-28
+- DOI：未获取
+- 来源：rss
+- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01615-3?rss=yes
+
+摘要精简：Cytomegalovirus (CMV) activity is enriched in brain metastases and associated with poor survival. Dong et al. show that CMV reprograms myeloid cells within the brain metastatic microenvironment and that antiviral treatment partially reverses these changes,...
+
+## 7. Stepwise assembly of the outer dynein arm is spatially regulated by heavy-chain translation and PIH1D1
+
+- 期刊：Cell Reports
+- 日期：2026-12-28
+- DOI：未获取
+- 来源：rss
+- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01649-9?rss=yes
+
+摘要精简：Balasubramaniam et al. demonstrate that the ciliary outer dynein arm is assembled co-translationally within dedicated cytoplasmic compartments enriched for chaperones and assembly factors. This study provides insights into how a large multisubunit protein...
+
+## 8. Septins regulate hematopoiesis and balance myeloid and erythroid lineage output in zebrafish
+
+- 期刊：Cell Reports
+- 日期：2026-12-30
+- DOI：未获取
+- 来源：rss
+- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01609-8?rss=yes
+
+摘要精简：Wright et al. showed that septins restrain hematopoiesis in zebrafish. Septin-deficient larvae produce more hematopoietic stem and progenitor cells and favor myeloid output at the expense of erythroid lineages, yielding more inflammatory macrophages that...
+
+## 9. Convergent evolution of potently neutralizing and protective human antibodies to a quaternary epitope on enterovirus D68
+
+- 期刊：Cell Reports
+- 日期：2026-12-25
+- DOI：未获取
+- 来源：rss
+- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01542-1?rss=yes
+
+摘要精简：Vogt et al. describe two human antibodies from different individuals that independently evolved to recognize the same vulnerable site on enterovirus D68. The antibodies neutralize diverse viral strains, prevent paralysis in mice, and identify a promising...
+
+## 10. CTLA-4-targeted regulatory T cell depletion enhances IAP antagonist-driven antitumor immunity
+
+- 期刊：Cell Reports
+- 日期：2026-12-28
+- DOI：未获取
+- 来源：rss
+- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01424-5?rss=yes
+
+摘要精简：The authors show that SMAC mimetics and CTLA-4 blockade cure mouse bladder cancer by maximizing tumor cell death, enhancing antigen presentation, activating cytotoxic T cells, and depleting Tregs.
