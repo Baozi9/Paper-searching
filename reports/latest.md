@@ -1,106 +1,106 @@
 # 今日 CNS 文献简报
 
-生成时间：2027-01-01 07:30
+生成时间：2027-01-02 06:58
 检索范围：近 7 天
 关键词：未设置，收集全部候选论文
 新增论文：10 篇
 
-## 1. Activation of the human sweet taste receptor by a sweet protein
+## 1. X-PIE: ensemble modeling of protein interaction heterogeneity from in-cell cross-linking mass spectrometry
 
-- 期刊：Cell
-- 日期：2026-12-31
-- DOI：未获取
+- 期刊：Nature Methods
+- 日期：2026-12-29
+- DOI：10.1038/s41592-026-03378-2
 - 来源：rss
-- 链接：https://www.cell.com/cell/fulltext/S0092-8674(26)01512-6?rss=yes
+- 链接：https://www.nature.com/articles/s41592-026-03378-2
 
-摘要精简：Cryo-EM structures capture the human sweet receptor from its resting state to the fully active complex bound to a sweetener and a heterotrimeric G protein. A structure with thaumatin reveals that this large sweet protein binds at sites far from the...
+摘要精简：Nature Methods, Published online: 29 December 2026; doi:10.1038/s41592-026-03378-2 X-PIE is an automated integrative framework that transforms in-cell cross-linking mass spectrometry data into structural models of protein complexes, revealing how proteins...
 
-## 2. GBA2-regulated hexosylceramide metabolism tunes CD8+ T-cell responsiveness and effector function
+## 2. LongcallD: joint calling and phasing of small, structural and mosaic variants from long reads
 
-- 期刊：Cell Reports
+- 期刊：Nature Methods
+- 日期：2026-12-29
+- DOI：10.1038/s41592-026-03423-0
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41592-026-03423-0
+
+摘要精简：Nature Methods, Published online: 29 December 2026; doi:10.1038/s41592-026-03423-0 LongcallD accurately calls small and structural germline variants or low frequency somatic variants by joint local read realignment through all variant types.
+
+## 3. Rapid, accurate long- and short-read mapping to large pangenome graphs with vg Giraffe
+
+- 期刊：Nature Methods
+- 日期：2026-12-29
+- DOI：10.1038/s41592-026-03384-4
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41592-026-03384-4
+
+摘要精简：Nature Methods, Published online: 29 December 2026; doi:10.1038/s41592-026-03384-4 This study introduces an updated version of the Giraffe software that maps both long and short reads to pangenome graphs, leading to enhanced genome variation analysis.
+
+## 4. Protein-guided RNA barcoding links transcriptomes to synaptic architecture
+
+- 期刊：Nature Methods
+- 日期：2026-12-29
+- DOI：10.1038/s41592-026-03391-5
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41592-026-03391-5
+
+摘要精简：Nature Methods, Published online: 29 December 2026; doi:10.1038/s41592-026-03391-5 Synapse-seq maps neuronal projections by trafficking RNA barcodes to synaptic sites with the help of targeting proteins fused to mRNA-binding domains, followed by single-cell...
+
+## 5. nnDetection: a self-configuring method for volumetric 3D object detection
+
+- 期刊：Nature Methods
 - 日期：2026-12-28
-- DOI：未获取
+- DOI：10.1038/s41592-026-03370-w
 - 来源：rss
-- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01604-9?rss=yes
+- 链接：https://www.nature.com/articles/s41592-026-03370-w
 
-摘要精简：Abdelrahman et al. identified GBA2-controlled hexosylceramide metabolism as a lipid-metabolic checkpoint that tunes CD8+ T-cell membrane organization, TCR responsiveness, and effector function. GBA2 deficiency enhances antiviral and antitumor activity in...
+摘要精简：Nature Methods, Published online: 28 December 2026; doi:10.1038/s41592-026-03370-w nnDetection is a generalized deep learning framework for 3D object detection in volumetric imaging.
 
-## 3. Age-associated T lymphocyte dysregulation disrupts alveolar epithelial homeostasis and promotes emphysema
+## 6. Fine-tuning eat-me signal by phosphatidylserine unsaturation safeguards murine erythroid differentiation
 
-- 期刊：Cell Reports
+- 期刊：Nature Communications
+- 日期：2026-12-31
+- DOI：10.1038/s41467-026-79973-w
+- 来源：rss
+- 链接：https://www.nature.com/articles/s41467-026-79973-w
+
+摘要精简：Nature Communications, Published online: 31 December 2026; doi:10.1038/s41467-026-79973-w Omi and colleagues show that phosphatidylserine fatty acid composition tunes the strength of the eat-me signal on developing red blood cells, helping protect them from...
+
+## 7. Observing stratospheric residence time from opposing transport timescales
+
+- 期刊：Nature Communications
 - 日期：2026-12-30
-- DOI：未获取
+- DOI：10.1038/s41467-026-80162-y
 - 来源：rss
-- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01620-7?rss=yes
+- 链接：https://www.nature.com/articles/s41467-026-80162-y
 
-摘要精简：Su et al. show that lung-resident T cells with senescent features accumulate with age and suppress AT2 organoid growth partly through IFNγ. In aged mice, senolytics, JAK1/JAK2 inhibition, and IL-7R blockade alleviate emphysematous changes, highlighting age-...
+摘要精简：Nature Communications, Published online: 30 December 2026; doi:10.1038/s41467-026-80162-y The time air has spent in the stratosphere is linked to the time it has left before exiting. This enables satellite-based estimates of residence times that could...
 
-## 4. Low-self-reactive, circulation-biased blood regulatory T cells sense danger-associated nucleotides to restrain atherosclerosis
+## 8. Circadian clocks time targets of disease in human brain organoids
 
-- 期刊：Cell Reports
-- 日期：2026-12-26
-- DOI：未获取
-- 来源：rss
-- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01635-9?rss=yes
-
-摘要精简：Sekiya et al. identify blood regulatory T cells with weak self-reactivity and heightened sensitivity to danger-associated nucleotides ATP and NAD+. These cells preferentially accumulate in atherosclerotic aortas, while engulfment of dying Tregs reprograms...
-
-## 5. Tumor-binding antibodies coat ovarian tumors but fail to engage FcγRIIIa, precluding antibody-dependent cytotoxicity
-
-- 期刊：Cell Reports
+- 期刊：Nature Communications
 - 日期：2026-12-29
-- DOI：未获取
+- DOI：10.1038/s41467-026-79793-y
 - 来源：rss
-- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01634-7?rss=yes
+- 链接：https://www.nature.com/articles/s41467-026-79793-y
 
-摘要精简：Loui et al. show that while patients with ovarian cancer produce tumor-targeting antibodies, these antibodies fail to trigger immune cell killing due to weak receptor engagement. This work reveals where the endogenous antibody response fails and defines a...
+摘要精简：Nature Communications, Published online: 29 December 2026; doi:10.1038/s41467-026-79793-y The authors show that human brain cells and tissues contain autonomous circadian clocks, with daily rhythms in functional activity and many disease-linked molecules,...
 
-## 6. Immune response to heterologous insulin requires MFSD12-dependent GILT catalytic activity
+## 9. Reconfigurable valley-locked waveguide modes in mass-modulated Dirac superlattices
 
-- 期刊：Cell Reports
-- 日期：2026-12-31
-- DOI：未获取
+- 期刊：Nature Communications
+- 日期：2026-12-29
+- DOI：10.1038/s41467-026-80646-x
 - 来源：rss
-- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01652-9?rss=yes
+- 链接：https://www.nature.com/articles/s41467-026-80646-x
 
-摘要精简：Zhou et al. find that GILT is required for the processing of heterologous insulin A1-14 epitope to induce murine follicular helper CD4+ T cells, germinal center B cells, and IgG antibody responses. GILT activity is tightly regulated by cysteine imported by...
+摘要精简：Nature Communications, Published online: 29 December 2026; doi:10.1038/s41467-026-80646-x Valley-locked modes offer robust wave transport but are usually confined to fixed interfaces. Here, the authors show that in-plane Dirac-mass modulation reconfigures...
 
-## 7. Hepatic succinate dehydrogenase is a pivotal center of systemic metabolism and nitrogen disposal
+## 10. Photoactivated chemical sensing payload for drone-enabled remote environmental monitoring
 
-- 期刊：Cell Reports
+- 期刊：Nature Communications
 - 日期：2026-12-28
-- DOI：未获取
+- DOI：10.1038/s41467-026-80450-7
 - 来源：rss
-- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01580-9?rss=yes
+- 链接：https://www.nature.com/articles/s41467-026-80450-7
 
-摘要精简：Mu et al. show that liver-specific complex II deficiency attenuates systemic metabolism, including gluconeogenesis and nitrogen disposal, which is rescued by high-sucrose or high-fat diets and exacerbated by high-protein diet. Complex II deficiency...
-
-## 8. Iron deficiency reprograms red pulp macrophages via ferroportin-SYK signaling and BCAA catabolism to enhance erythrophagocytosis
-
-- 期刊：Cell Reports
-- 日期：2026-12-29
-- DOI：未获取
-- 来源：rss
-- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01588-3?rss=yes
-
-摘要精简：Mandal et al. identify an adaptive program through which iron deficiency reprograms iron-recycling splenic macrophages, coupling enhanced RBC clearance to mitochondrial/BCAA metabolism through ferroportin-SYK signaling.
-
-## 9. Enhancing autophagy-dependent cholesterol efflux in lung macrophages restrains neutrophilic T2-low airway inflammation
-
-- 期刊：Cell Reports
-- 日期：2026-12-31
-- DOI：未获取
-- 来源：rss
-- 链接：https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01642-6?rss=yes
-
-摘要精简：Liu et al. show that autophagy deficiency impairs macrophage cholesterol efflux and alters macrophage activation, contributing to steroid-resistant T2-low airway inflammation. Early LXR activation attenuates T2-low inflammation, increases T2-high features,...
-
-## 10. Delactylating STAT3 with a prokaryotic deacetylase revitalizes cytotoxic T cells in colorectal cancer
-
-- 期刊：Cell Metabolism
-- 日期：2026-12-31
-- DOI：未获取
-- 来源：rss
-- 链接：https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00543-7?rss=yes
-
-摘要精简：The molecular target and regulation mechanisms of L-lactylation contributing to impaired anti-tumor immunity remain incompletely understood. Geng et al. identified the probiotic enzyme fdCobB_2 from Faecalibacterium duncaniae as a novel mammalian STAT3...
+摘要精简：Nature Communications, Published online: 28 December 2026; doi:10.1038/s41467-026-80450-7 The authors develop a photoactivated 3D ZnO@ZnS gas-sensing payload that enables low-power, selective NO2 detection and wireless drone-based monitoring in remote...
